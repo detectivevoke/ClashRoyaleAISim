@@ -1,0 +1,81 @@
+{
+ "type": "battle",
+ "seed": 77,
+ "engine_seed": 1930765175,
+ "decks": [
+  [
+   "SkeletonKing",
+   "Fisherman",
+   "EliteArcher",
+   "GoblinGang",
+   "AngryBarbarians",
+   "Monk",
+   "RoyalHogs",
+   "RoyalRecruits"
+  ],
+  [
+   "DarkWitch",
+   "GoblinBarrel",
+   "InfernoDragon",
+   "Skeletons",
+   "Mirror",
+   "BlowdartGoblin",
+   "Bats",
+   "MightyMiner"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 176,
+ "play_every": 6,
+ "illegal_share": 0.25,
+ "actions": [
+  [
+   0,
+   "play",
+   1,
+   "InfernoDragon",
+   17499,
+   30000
+  ],
+  [
+   6,
+   "play",
+   1,
+   "Bats",
+   1013,
+   30397
+  ],
+  [
+   66,
+   "play",
+   1,
+   "Skeletons",
+   13414,
+   29167
+  ],
+  [
+   174,
+   "play",
+   1,
+   "Mirror",
+   -1,
+   15224
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "legal_play_refused|Mirror",
+  "tick": 174,
+  "detail": "side 1 Mirror at -1,15224 refused",
+  "trace": null
+ }
+}

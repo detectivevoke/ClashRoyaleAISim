@@ -1,0 +1,81 @@
+{
+ "type": "battle",
+ "seed": 96,
+ "engine_seed": 88666213,
+ "decks": [
+  [
+   "SuspiciousBush",
+   "RoyalDelivery",
+   "Golem",
+   "GoblinGang",
+   "RoyalHogs",
+   "SuperEliteArcher",
+   "MergeMaiden_Mounted",
+   "SpearGoblins"
+  ],
+  [
+   "Goblins",
+   "IceGolemite",
+   "Snowball",
+   "Tornado",
+   "Musketeer",
+   "RamRider",
+   "MiniPekka",
+   "RoyalDelivery"
+  ]
+ ],
+ "levels": [
+  9,
+  14
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 1253,
+ "play_every": 10,
+ "illegal_share": 0.1,
+ "actions": [
+  [
+   0,
+   "play",
+   1,
+   "RamRider",
+   16885,
+   29658
+  ],
+  [
+   740,
+   "play",
+   1,
+   "Goblins",
+   9000,
+   30999
+  ],
+  [
+   850,
+   "play",
+   0,
+   "SuperEliteArcher",
+   11999,
+   1000
+  ],
+  [
+   850,
+   "play",
+   1,
+   "IceGolemite",
+   11471,
+   24580
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "projectile_far_outside|SuperEliteArcherArrow",
+  "tick": 1052,
+  "detail": "projectile SuperEliteArcherArrow at 22184,9381",
+  "trace": null
+ }
+}

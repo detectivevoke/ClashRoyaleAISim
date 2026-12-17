@@ -1,0 +1,4 @@
+# Known failing tests: tools/run_suite.py exits non-zero only for failures NOT listed here.
+# One entry per line:  module::Class.test_method  (globs allowed; module::* = whole module;
+# module::<crash> / module::<timeout> = the module died). Reason after '#'.
+# Delete a line in the commit that fixes it; the runner prints entries that went green as STALE.

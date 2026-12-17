@@ -1,0 +1,73 @@
+{
+ "type": "battle",
+ "seed": 16,
+ "engine_seed": 220083419,
+ "decks": [
+  [
+   "RamRider",
+   "GoldenKnight",
+   "DarkMagic",
+   "ThreeMusketeers",
+   "Witch",
+   "GlobalClone",
+   "Poison",
+   "Bats"
+  ],
+  [
+   "GoblinHut",
+   "AxeMan",
+   "Pekka",
+   "GoblinPartyRocket",
+   "ElixirGolem",
+   "Valkyrie",
+   "Musketeer",
+   "GlobalLightning"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  12,
+  9
+ ],
+ "heroes": [],
+ "ticks": 184,
+ "play_every": 16,
+ "illegal_share": 0.1,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "DarkMagic",
+   7990,
+   25073
+  ],
+  [
+   0,
+   "play",
+   1,
+   "ElixirGolem",
+   5384,
+   17847
+  ],
+  [
+   16,
+   "play",
+   0,
+   "Bats",
+   8999,
+   14499
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "elixir_conservation|step",
+  "tick": 182,
+  "detail": "side 0: elixir+spent+wasted=102396, start+regen=92396 (diff 10000)",
+  "trace": null
+ }
+}

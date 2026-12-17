@@ -1,0 +1,27 @@
+crsim
+Copyright 2026 crsim contributors
+
+This product includes software ported from crforge
+(https://github.com/voonhous/crforge), Copyright 2025-2026 voonhous,
+licensed under the Apache License 2.0. Ported modules name the crforge
+file and commit (1f4243c4aec474199ba83edc329b651686c350c6) they follow.
+The recorded battles in src/crsim/tests/data/replays come from crforge's
+examples.
+
+The pre-existing simulator by Jason-XII
+(https://github.com/Jason-XII/clash-royale-simulator) is where this project
+started; the card catalogue files in src/crsim/data/legacy come from it.
+
+The aggregate counts in src/crsim/rl/data were computed from the public
+Hugging Face dataset A1A2CV3/IL_Replay_1115 (fan-made research data). No
+replays are included.
+
+---
+
+Clash Royale is a game created and published by Supercell Oy.
+"Clash Royale", "Supercell", and related names, characters, and imagery
+are trademarks of Supercell Oy. This project is an independent fan-made
+simulator for educational and research purposes and is not affiliated with,
+endorsed by, or associated with Supercell in any way. The card statistics in
+src/crsim/data are Supercell's game data, used under Supercell's Fan Content
+Policy (https://supercell.com/en/fan-content-policy/).

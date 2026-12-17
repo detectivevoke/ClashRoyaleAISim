@@ -1,0 +1,61 @@
+{
+ "type": "battle",
+ "seed": 50,
+ "engine_seed": 2071201773,
+ "decks": [
+  [
+   "IceWizard",
+   "FirespiritHut",
+   "BattleRam",
+   "HogRider",
+   "Freeze",
+   "Graveyard",
+   "ZapMachine",
+   "SuperLavaHound"
+  ],
+  [
+   "Freeze",
+   "Skeletons",
+   "BarbLog",
+   "Balloon",
+   "GoblinBarrel",
+   "RoyalDelivery",
+   "Valkyrie",
+   "Tornado"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 93,
+ "play_every": 16,
+ "illegal_share": 0.25,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "BattleRam",
+   10783,
+   7438
+  ]
+ ],
+ "fork": {
+  "tick": 90,
+  "steps": 103,
+  "actions": []
+ },
+ "determinism": false,
+ "expect": {
+  "signature": "fork_fidelity|BattleRam",
+  "tick": 91,
+  "detail": "a fork (made at tick 90) stepped with the original's actions diverged at tick 91: unit 7: original ('BattleRam', 13657, 11795, 1, 967, False), fork ('BattleRam', 13651, 11735, 1, 967, False)",
+  "trace": null
+ }
+}

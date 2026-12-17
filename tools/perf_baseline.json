@@ -1,0 +1,62 @@
+{
+  "tolerance": 0.15,
+  "measured": {
+    "date": "2026-12-01",
+    "python": "3.14.2",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "runs": 5,
+    "measure": "min process_time over interleaved runs"
+  },
+  "scenarios": {
+    "bridge_step": {
+      "ticks": 2000,
+      "ms_per_tick": 1.64062,
+      "digest": "0ef1b69815c3cce4f78791f3b261353eaaa261fda413c441d5cdd0d6f72f409b"
+    },
+    "bridge_step_obs": {
+      "ticks": 2000,
+      "ms_per_tick": 1.71094,
+      "digest": "0ef1b69815c3cce4f78791f3b261353eaaa261fda413c441d5cdd0d6f72f409b"
+    },
+    "content_heavy": {
+      "ticks": 3000,
+      "ms_per_tick": 0.88542,
+      "digest": "0432688b4c57651399e35defb05c56e767bfe3c6d788631bc52e38f495eedf65"
+    },
+    "env_step": {
+      "ticks": 2500,
+      "ms_per_tick": 2.39375,
+      "digest": "7150e88bf85945ac2b70a413a4485804f6481063c108cb28c10ab04dfdcccbb3"
+    },
+    "fresh:busy_mirror_s3": {
+      "ticks": 3986,
+      "ms_per_tick": 2.8263,
+      "digest": "6c8391106df9b1f8317bd86a37521a2ba061cd017c8c3e8014fdce3b2f6365b1"
+    },
+    "fresh:busy_vs_beatdown_s4": {
+      "ticks": 3601,
+      "ms_per_tick": 2.42554,
+      "digest": "f3d644db26e04432cca352c59592cbe51c05fc41ec09503e2f1cb97759a828ea"
+    },
+    "fresh:hog_mirror_s1": {
+      "ticks": 3732,
+      "ms_per_tick": 1.30627,
+      "digest": "b1b07f9425c68dca51644aa32524dfcfe0cb4e813f2793433046bf5f97dc4359"
+    },
+    "fresh:hog_vs_beatdown_s2": {
+      "ticks": 3601,
+      "ms_per_tick": 1.6879,
+      "digest": "8de4eb2c07301e6e565ac0a0d81808f5364e6c366d200f72a3435f1eff79ab21"
+    },
+    "replay:real_ladder": {
+      "ticks": 2429,
+      "ms_per_tick": 1.42162,
+      "digest": "339427f5029ac17d6f90eeb6e3c6fe8aeb821df0d1dbb04cdb123b310e37181a"
+    },
+    "replay:scripted_ladder": {
+      "ticks": 3051,
+      "ms_per_tick": 2.00242,
+      "digest": "0ac8aa5a1c586db70d7cb8b72233cb3d9fc2573cfe67d0992de683006c890f72"
+    }
+  }
+}

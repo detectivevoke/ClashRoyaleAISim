@@ -1,0 +1,57 @@
+{
+ "type": "battle",
+ "seed": 162,
+ "engine_seed": 1938675489,
+ "decks": [
+  [
+   "SuperWitch",
+   "GiantSkeleton",
+   "ElectroSpirit",
+   "ZapMachine",
+   "ElectroWizard",
+   "Graveyard",
+   "Wizard",
+   "Goblins"
+  ],
+  [
+   "MergeMaiden_Normal",
+   "Goblins",
+   "LavaHound",
+   "BarbarianHut",
+   "Barbarians",
+   "RoyalRecruits_Chess",
+   "Heal",
+   "Rage"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 42,
+ "play_every": 3,
+ "illegal_share": 0.25,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "SuperWitch",
+   16999,
+   14999
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "ground_unit_clips_water|spawned_in_water",
+  "tick": 40,
+  "detail": "unit 10 Skeleton at 15519,15724 (cell 31,31) state 1 for 2 ticks",
+  "trace": null
+ }
+}

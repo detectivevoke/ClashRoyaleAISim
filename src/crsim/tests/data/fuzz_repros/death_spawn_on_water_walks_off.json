@@ -1,0 +1,73 @@
+{
+ "type": "battle",
+ "seed": 189,
+ "engine_seed": 113748000,
+ "decks": [
+  [
+   "Golem",
+   "Rascals",
+   "RoyalDelivery",
+   "Mirror",
+   "ZapMachine",
+   "Freeze",
+   "Zap",
+   "SkeletonBalloon"
+  ],
+  [
+   "Earthquake",
+   "MegaKnight",
+   "GlobalLightning",
+   "GoblinPartyHut",
+   "Witch",
+   "DarkMagic",
+   "WarmSpell",
+   "GoblinDrill"
+  ]
+ ],
+ "levels": [
+  14,
+  11
+ ],
+ "king_levels": [
+  15,
+  14
+ ],
+ "heroes": [],
+ "ticks": 233,
+ "play_every": 3,
+ "illegal_share": 0.1,
+ "actions": [
+  [
+   3,
+   "play",
+   0,
+   "RoyalDelivery",
+   11729,
+   24814
+  ],
+  [
+   6,
+   "play",
+   1,
+   "GoblinPartyHut",
+   6675,
+   20814
+  ],
+  [
+   114,
+   "play",
+   0,
+   "SkeletonBalloon",
+   9437,
+   8981
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "ground_unit_in_water|spawned_in_water",
+  "tick": 231,
+  "detail": "unit 25 SkeletonContainerNew at 8560,16364 (cell 17,32) state 4 for 2 ticks",
+  "trace": null
+ }
+}

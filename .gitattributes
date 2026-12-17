@@ -1,0 +1,5 @@
+* text=auto
+# Shell scripts keep LF endings, or bash (Git Bash included) fails on the \r.
+*.sh text eol=lf
+*.gz binary
+*.gif binary

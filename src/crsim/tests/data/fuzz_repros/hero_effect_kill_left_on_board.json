@@ -1,0 +1,117 @@
+{
+ "type": "battle",
+ "seed": 199,
+ "engine_seed": 1853642205,
+ "decks": [
+  [
+   "SuperHogRider",
+   "DarkWitch",
+   "Earthquake",
+   "Goblinstein",
+   "BattleRam",
+   "GoblinCage",
+   "SkeletonKing",
+   "Bowler"
+  ],
+  [
+   "GlobalLightning",
+   "MegaMinion",
+   "Tombstone",
+   "SuperMiniPekka",
+   "Ghost",
+   "RoyalDelivery",
+   "Tornado",
+   "SpearGoblins"
+  ]
+ ],
+ "levels": [
+  11,
+  15
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [
+  "Tombstone",
+  "MegaMinion"
+ ],
+ "ticks": 471,
+ "play_every": 3,
+ "illegal_share": 0.0,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "Goblinstein",
+   13516,
+   2083
+  ],
+  [
+   0,
+   "play",
+   1,
+   "RoyalDelivery",
+   2121,
+   23934
+  ],
+  [
+   3,
+   "play",
+   1,
+   "Ghost",
+   11543,
+   21177
+  ],
+  [
+   93,
+   "ability",
+   1,
+   8
+  ],
+  [
+   114,
+   "play",
+   1,
+   "SpearGoblins",
+   12596,
+   17175
+  ],
+  [
+   282,
+   "play",
+   0,
+   "SkeletonKing",
+   3543,
+   11344
+  ],
+  [
+   282,
+   "play",
+   1,
+   "MegaMinion",
+   14485,
+   20603
+  ]
+ ],
+ "fork": {
+  "tick": 446,
+  "steps": 78,
+  "actions": [
+   [
+    458,
+    "ability",
+    1,
+    50
+   ]
+  ]
+ },
+ "determinism": false,
+ "expect": {
+  "signature": "dead_unit_on_board|goblinstein_doctor",
+  "tick": 469,
+  "detail": "unit 8 dead=True removed=False",
+  "trace": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "name": "fireball_tower",
+ "seed": 15,
+ "words": [
+  1,
+  2
+ ],
+ "decks": [
+  [
+   "Knight",
+   "Archer",
+   "Goblins",
+   "Giant",
+   "Minions",
+   "Musketeer",
+   "Fireball",
+   "Arrows"
+  ],
+  [
+   "Knight",
+   "Archer",
+   "Goblins",
+   "Giant",
+   "Minions",
+   "Musketeer",
+   "Fireball",
+   "Arrows"
+  ]
+ ],
+ "card_level": 11,
+ "tower_level": 11,
+ "ticks": 300,
+ "plays": [
+  {
+   "side": 0,
+   "card": "Fireball",
+   "x": 3500,
+   "y": 25500,
+   "tick": 120
+  }
+ ]
+}

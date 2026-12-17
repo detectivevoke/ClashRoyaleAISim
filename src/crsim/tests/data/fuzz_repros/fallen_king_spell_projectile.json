@@ -1,0 +1,67 @@
+{
+ "type": "fold",
+ "seed": 2,
+ "engine_seed": 1028798587,
+ "decks": [
+  [
+   "DarkMagic",
+   "GoblinMachine",
+   "MegaKnight",
+   "BarbLog",
+   "InfernoTower",
+   "IceWizard",
+   "Balloon",
+   "ElectroDragon"
+  ],
+  [
+   "MiniPekka",
+   "Knight",
+   "Rocket",
+   "Tombstone",
+   "ElectroDragon",
+   "BarbarianLauncher",
+   "Miner",
+   "Fireball"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 10,
+ "play_every": 6,
+ "illegal_share": 0.25,
+ "actions": null,
+ "fork": null,
+ "determinism": false,
+ "events": [
+  {
+   "tick": 1,
+   "kind": "tower_destroyed",
+   "team": 1,
+   "side": "king"
+  },
+  {
+   "tick": 2,
+   "team": 1,
+   "card": "Rocket",
+   "tile": [
+    9000,
+    10000
+   ]
+  }
+ ],
+ "stop_tick": null,
+ "extra_steps": 60,
+ "expect": {
+  "signature": "exception_step|AttributeError@battle.py:1571:deal_area_damage",
+  "tick": 56,
+  "detail": "AttributeError: 'NoneType' object has no attribute 'target' ",
+  "trace": "Traceback (most recent call last):\n  File \"tools\\fuzz_engine.py\", line 978, in check_fold\n    bridge.step(1)\n    ~~~~~~~~~~~^^^\n  File \"src\\crsim\\bridge.py\", line 461, in step\n    self.battle.step(continue_after_end=True)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src\\crsim\\battle.py\", line 2079, in step\n    self._tick_projectiles()\n    ~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"src\\crsim\\battle.py\", line 2002, in _tick_projectiles\n    self._impact(projectile)\n    ~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"src\\crsim\\battle.py\", line 2018, in _impact\n    outcome = self.deal_area_damage(owner, projectile.x, projectile.y, projectile.radius,\n                                    projectile.damage, tower_damage, projectile.id,\n                                    projectile.hits_air, projectile.hits_ground,\n                                    chain=chain)\n  File \"src\\crsim\\battle.py\", line 1571, in deal_area_damage\n    outcome = AreaDamage.damage(attacker.target, views, area, queries, chain=chain)\n                                ^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'target'\n"
+ }
+}

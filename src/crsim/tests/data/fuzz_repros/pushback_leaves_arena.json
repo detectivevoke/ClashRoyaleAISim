@@ -1,0 +1,73 @@
+{
+ "type": "battle",
+ "seed": 1385,
+ "engine_seed": 1992694103,
+ "decks": [
+  [
+   "GoldenKnight",
+   "GoblinCurse",
+   "Firecracker",
+   "Witch",
+   "Fireball",
+   "Goblins",
+   "PrinceBuff",
+   "GoblinHut"
+  ],
+  [
+   "GoblinPartyHut",
+   "InfernoTower",
+   "Bomber",
+   "GoldenKnight",
+   "GoblinMachine",
+   "Pekka",
+   "Arrows",
+   "MovingCannon"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 36,
+ "play_every": 6,
+ "illegal_share": 0.0,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "Fireball",
+   3149,
+   22057
+  ],
+  [
+   0,
+   "play",
+   1,
+   "Bomber",
+   5720,
+   19699
+  ],
+  [
+   6,
+   "play",
+   1,
+   "GoldenKnight",
+   290,
+   22874
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "outside_arena|GoldenKnight",
+  "tick": 34,
+  "detail": "unit 9 GoldenKnight at -389,22686 state 1",
+  "trace": null
+ }
+}

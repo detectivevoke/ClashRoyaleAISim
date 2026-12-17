@@ -1,0 +1,15 @@
+[SPELL_EVOLVED.Giant_EV1]
+SummonCharactersList = ["Giant_EV1"]
+SummonCharactersOffsetsX = [0]
+SummonCharactersOffsetsY = [0]
+SummonCharacter = ""
+IconSWF         = "sc/ui_card_giant_evolution.sc"
+IconFile        = "giant_evolution_card"
+HighresPlaceholderAsset = "sc/ui_card_info_fx.sc#card_info_fx_evolution"
+HighresImageFilename    = "image/chr_evolution/giant_evolution.png"
+TID             = "TID_SPELL_GIANT"
+TID_INFO        = "TID_SPELL_INFO_EVO_GIANT"
+Stats = "giant_evo"
+Rarity = "Rare"
+NotInUse = false
+NotVisible = false

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# The optional C speedups, built by tools/build_cext.py
+src/crsim/_cext/_speedups*.pyd
+src/crsim/_cext/_speedups*.so
+src/crsim/_cext/*.o
+
+# Output of tools, benchmarks and training runs
+runs/
+recordings/
+*.pt
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

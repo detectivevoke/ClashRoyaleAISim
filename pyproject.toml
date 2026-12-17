@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crsim"
+version = "0.1.0"
+description = "A fast, deterministic Clash Royale battle simulator with a lookahead Hog Cycle AI you can play against."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Topic :: Games/Entertainment :: Simulation",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+# Gymnasium wrapper and the PPO / AlphaZero-style training code.
+rl = ["gymnasium>=0.29", "torch>=2.1"]
+# Rebuilding the pro-game counts from the replay dataset.
+pro = ["pyarrow>=14", "zstandard>=0.22"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+crsim = ["data/**/*", "rl/data/*", "_cext/*.c", "_cext/*.h"]

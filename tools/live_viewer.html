@@ -1,0 +1,109 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>crsim live viewer</title>
+<style>
+ body{margin:0;background:#15171c;color:#e8e8e8;font:14px system-ui,sans-serif;display:flex;gap:16px;padding:12px;height:100vh;box-sizing:border-box}
+ canvas{height:100%;width:auto;flex:none;border-radius:6px}
+ #side{width:340px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+ fieldset{border:1px solid #333;border-radius:8px;padding:6px 8px;margin:0}
+ legend{padding:0 4px} select,input{width:100%;box-sizing:border-box;background:#22262e;color:#eee;border:1px solid #3a3f4a;border-radius:5px;padding:4px;margin:2px 0}
+ .lab{font-size:11px;color:#aaa} .bar{height:10px;background:#2b2f38;border-radius:5px;overflow:hidden}
+ .bar>div{height:100%} button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 12px;cursor:pointer}
+ button.go{background:#1f9d55;font-weight:600} #log{flex:1;overflow:auto;background:#1d2027;border-radius:8px;padding:6px;font-size:12px;min-height:80px}
+ .b{color:#7fb0ff}.r{color:#ff8c8c} .row{display:flex;gap:6px;align-items:center} #status{font-size:12px;color:#bbb}
+</style></head><body>
+<canvas id="c" width="432" height="768"></canvas>
+<div id="side">
+ <fieldset><legend class="r">Red (top)</legend>
+  <div class="lab">Pilot</div><select id="pb"></select>
+  <div class="lab">Deck</div><select id="db"></select>
+  <input id="cb" placeholder="or custom: 8 card names, comma-separated" style="display:none">
+ </fieldset>
+ <fieldset><legend class="b">Blue (bottom)</legend>
+  <div class="lab">Pilot</div><select id="pa"></select>
+  <div class="lab">Deck</div><select id="da"></select>
+  <input id="ca" placeholder="or custom: 8 card names, comma-separated" style="display:none">
+ </fieldset>
+ <div class="row"><span class="lab">Seed</span><input id="seed" type="number" value="1" style="width:70px">
+  <label class="lab"><input type="checkbox" id="evos" checked style="width:auto"> evolutions</label>
+  <button class="go" id="go">▶ Run</button></div>
+ <div class="row"><span class="lab">Speed</span><select id="sp" style="width:auto">
+  <option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1× (real time)</option>
+  <option value="2">2×</option><option value="4">4×</option><option value="8">8×</option><option value="1000">max</option></select>
+  <button id="pp">Pause</button><button id="rs">Replay</button></div>
+ <div id="status"></div>
+ <div class="row" style="justify-content:space-between"><span id="clock" style="font-size:26px;font-weight:600">3:00</span><span id="crowns"></span></div>
+ <div class="lab r">Red elixir <span id="ern"></span></div><div class="bar"><div id="er" style="background:#e05a8a"></div></div>
+ <div class="lab b">Blue elixir <span id="ebn"></span></div><div class="bar"><div id="eb" style="background:#c050e0"></div></div>
+ <div id="log"></div>
+</div>
+<script>
+const TILE=24,W=18,H=32,U=1000, cv=document.getElementById('c'), g=cv.getContext('2d'), $=id=>document.getElementById(id);
+const px=x=>x/U*TILE, py=y=>(H-y/U)*TILE;
+let F=[], plays=[], job=null, next=0, done=false, i=0, acc=0, last=null, paused=false, speed=1, logged=0, result=null, fetching=false;
+const ABBR={HogRider:'Hog',Musketeer:'Musk',Knight:'Knight',Cannon:'Cannon',Skeleton:'Skel',IceSpirits:'IceSp',IceSpirit:'IceSp',
+ Golem:'GOLEM',Golemite:'Golemite',DarkWitch:'NWitch',BabyDragon:'BabyD',RageBarbarian:'LJack',MegaMinion:'MegaM',Barbarian:'Barb',Bat:'Bat'};
+const ab=c=>ABBR[c]||c.replace(/_.*/,'').slice(0,9);
+async function init(){
+ const o=await (await fetch('/api/options')).json();
+ for(const id of ['pa','pb'])for(const [v,l] of o.pilots){const op=new Option(l,v);$(id).add(op)}
+ for(const id of ['da','db']){for(const d of o.decks){const op=new Option(d.name,d.name);op.title=d.cards.join(', ');$(id).add(op)}$(id).add(new Option('Custom…','__custom'))}
+ $('pa').value='hog28';$('da').value='Hog 2.8 Cycle';$('pb').value='cb_beatdown';$('db').value='Counter deck: beatdown';
+ for(const s of ['a','b'])$('d'+s).onchange=()=>{$('c'+s).style.display=$('d'+s).value==='__custom'?'block':'none'};
+}
+function deckOf(s){return $('d'+s).value==='__custom'?$('c'+s).value:$('d'+s).value}
+async function run(){
+ const q=new URLSearchParams({pa:$('pa').value,da:deckOf('a'),pb:$('pb').value,db:deckOf('b'),seed:$('seed').value,evos:$('evos').checked?1:0});
+ const r=await (await fetch('/api/start?'+q)).json();
+ job=r.job;F=[];plays=[];next=0;done=false;i=0;acc=0;logged=0;result=null;$('log').innerHTML='';$('status').textContent='simulating…';
+}
+async function poll(){
+ if(!job||done||fetching)return; fetching=true;
+ try{const r=await (await fetch(`/api/frames?job=${job}&from=${next}`)).json();
+  if(r.error){$('status').textContent='Error: '+r.error.split('\n').slice(-3).join(' ');done=true;return}
+  F.push(...r.frames);next=r.next;plays=r.plays;done=r.done;result=r.result;
+  $('status').textContent=(done?'simulated ':'simulating… ')+F.length+' ticks'+(result?` — final crowns Blue ${result.crowns[0]} : ${result.crowns[1]} Red`:'');
+ }finally{fetching=false}
+}
+setInterval(poll,300);
+function arena(){
+ g.fillStyle='#3e7a3a';g.fillRect(0,0,cv.width,cv.height);
+ for(let x=0;x<W;x++)for(let y=0;y<H;y++)if((x+y)%2){g.fillStyle='#43823f';g.fillRect(x*TILE,y*TILE,TILE,TILE)}
+ g.fillStyle='#3a78b8';g.fillRect(0,15*TILE,cv.width,2*TILE);
+ g.fillStyle='#8a6a44';g.fillRect(2.5*TILE,15*TILE,2*TILE,2*TILE);g.fillRect(13.5*TILE,15*TILE,2*TILE,2*TILE);
+}
+function draw(f){
+ arena(); if(!f)return;
+ for(const z of f.z){g.beginPath();g.arc(px(z[0]),py(z[1]),Math.max(px(z[2]),6),0,7);g.fillStyle=z[3]?'rgba(255,120,120,.25)':'rgba(120,170,255,.25)';g.fill();
+  g.fillStyle='#fff';g.font='10px sans-serif';g.fillText(z[4].slice(0,10),px(z[0])-16,py(z[1]))}
+ const us=f.u.slice().sort((a,b)=>(a[2]==='t')-(b[2]==='t'));
+ for(const u of us){
+  const [id,side,k,card,x,y,hp,mx,evo]=u, X=px(x), Y=py(y), col=side?'#e05252':'#3f7ee8';
+  if(k==='p'||k==='k'){const s=k==='k'?TILE*2:TILE*1.5;g.fillStyle=col;g.fillRect(X-s,Y-s,2*s,2*s);g.strokeStyle='#222';g.strokeRect(X-s,Y-s,2*s,2*s);
+   g.fillStyle='#fff';g.font='bold 12px sans-serif';g.textAlign='center';g.fillText(hp,X,Y+4);g.textAlign='left';continue}
+  const r=k==='b'?11:(/^(Golem|Giant|Pekka|MegaKnight|LavaHound|RoyalGiant|ElectroGiant|GoblinGiant|GiantSkeleton)$/.test(card)?14:8);
+  if(k==='b'){g.fillStyle=col;g.fillRect(X-r,Y-r,2*r,2*r)}else{g.beginPath();g.arc(X,Y,r,0,7);g.fillStyle=col;g.fill()}
+  if(evo){g.strokeStyle='#d58cff';g.lineWidth=2;g.strokeRect?0:0;g.beginPath();g.arc(X,Y,r+2,0,7);g.stroke();g.lineWidth=1}
+  g.fillStyle='#fff';g.font='10px sans-serif';g.textAlign='center';g.fillText(ab(card),X,Y-r-5);g.textAlign='left';
+  if(mx>0){g.fillStyle='#111';g.fillRect(X-r,Y+r+2,2*r,3);g.fillStyle=side?'#ff9a9a':'#9ac0ff';g.fillRect(X-r,Y+r+2,2*r*hp/mx,3)}
+ }
+ for(const p of f.p){g.beginPath();g.arc(px(p[0]),py(p[1]),3,0,7);g.fillStyle='#ffd34d';g.fill()}
+ const sec=f.t*0.05, ot=sec>180, s=ot?sec-180:180-sec;
+ $('clock').textContent=(ot?'OT +':'')+Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+ $('eb').style.width=(f.e[0]*10)+'%';$('er').style.width=(f.e[1]*10)+'%';$('ebn').textContent=f.e[0];$('ern').textContent=f.e[1];
+ const kt=f.u.filter(u=>u[2]==='p'||u[2]==='k');
+ $('crowns').textContent='Towers: Blue '+kt.filter(u=>u[1]===0).length+' · Red '+kt.filter(u=>u[1]===1).length;
+ while(logged<plays.length&&plays[logged][0]<=f.t){const p=plays[logged++];const d=document.createElement('div');
+  d.className=p[1]?'r':'b';d.textContent=(p[0]*0.05).toFixed(1)+'s  '+(p[1]?'Red':'Blue')+': '+p[2];
+  const L=$('log');L.appendChild(d);L.scrollTop=1e9}
+}
+function loop(ts){
+ if(last===null)last=ts; const dt=Math.min(ts-last,250); last=ts;
+ if(!paused&&F.length){acc+=dt*speed; while(acc>=50&&i<F.length-1){i++;acc-=50} if(i>=F.length-1)acc=0}
+ draw(F[i]); requestAnimationFrame(loop);
+}
+$('go').onclick=run;
+$('pp').onclick=e=>{paused=!paused;e.target.textContent=paused?'Play':'Pause'};
+$('rs').onclick=()=>{i=0;acc=0;logged=0;$('log').innerHTML=''};
+$('sp').onchange=e=>speed=+e.target.value;
+init().then(run); requestAnimationFrame(loop);
+</script></body></html>

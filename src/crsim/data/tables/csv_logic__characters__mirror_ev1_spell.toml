@@ -1,0 +1,20 @@
+[SPELL_EVOLVED.Mirror_EV1]
+Effect = "vfx_mirror_evo_deploy"
+IconSWF         = "sc/ui_card_mirror_evolution.sc"
+IconFile        = "mirror_evolution_card_menu"
+BattleIconFile  = "mirror_evolution_card"
+HighresPlaceholderAsset = "sc/ui_card_info_fx.sc#card_info_fx_evolution"
+HighresImageFilename    = "image/chr_evolution/mirror_evolution.png"
+TID             = "TID_SPELL_MIRROR"
+TID_INFO        = "TID_SPELL_INFO_EVO_MIRROR"
+SummonCharacter = ""
+Mirror          = true
+Rarity          = "Epic"
+UnlockArena     = "Arena_L1"
+CanPlaceOnBuildings = true
+CanDeployOnEnemySide = true
+CastSound       = "soundbanks/ui_battle_general/ui_battle_general_spellcasting"
+PveDefenseType  = "Range"
+DarkElixirCost  = 2
+NotInUse = false
+NotVisible = false

@@ -1,0 +1,49 @@
+{
+ "name": "knight_vs_knight",
+ "seed": 15,
+ "words": [
+  1,
+  2
+ ],
+ "decks": [
+  [
+   "Knight",
+   "Archer",
+   "Goblins",
+   "Giant",
+   "Minions",
+   "Musketeer",
+   "Fireball",
+   "Arrows"
+  ],
+  [
+   "Knight",
+   "Archer",
+   "Goblins",
+   "Giant",
+   "Minions",
+   "Musketeer",
+   "Fireball",
+   "Arrows"
+  ]
+ ],
+ "card_level": 11,
+ "tower_level": 11,
+ "ticks": 900,
+ "plays": [
+  {
+   "side": 0,
+   "card": "Knight",
+   "x": 3500,
+   "y": 12500,
+   "tick": 120
+  },
+  {
+   "side": 1,
+   "card": "Knight",
+   "x": 3500,
+   "y": 19500,
+   "tick": 120
+  }
+ ]
+}

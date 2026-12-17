@@ -1,0 +1,97 @@
+{
+ "type": "battle",
+ "seed": 1288,
+ "engine_seed": 1380426857,
+ "decks": [
+  [
+   "Fireball",
+   "SkeletonWarriors",
+   "MergeMaiden",
+   "Berserker",
+   "Bats",
+   "InfernoDragon",
+   "Bowler",
+   "SuperEliteArcher"
+  ],
+  [
+   "Freeze",
+   "MiniPekka",
+   "IceGolemite",
+   "MightyMiner",
+   "BombTower",
+   "MergeMaiden",
+   "GiantSkeleton",
+   "MergeMaiden_Normal"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  15,
+  13
+ ],
+ "heroes": [],
+ "ticks": 639,
+ "play_every": 16,
+ "illegal_share": 0.1,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "SkeletonWarriors",
+   4620,
+   9312
+  ],
+  [
+   0,
+   "play",
+   1,
+   "GiantSkeleton",
+   3284,
+   28474
+  ],
+  [
+   128,
+   "play",
+   1,
+   "IceGolemite",
+   1712,
+   28765
+  ],
+  [
+   288,
+   "play",
+   0,
+   "Fireball",
+   17499,
+   1001
+  ],
+  [
+   352,
+   "play",
+   1,
+   "BombTower",
+   2999,
+   17500
+  ],
+  [
+   512,
+   "play",
+   0,
+   "InfernoDragon",
+   656,
+   6445
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "outside_arena|InfernoDragon",
+  "tick": 624,
+  "detail": "unit 34 InfernoDragon at -42,5947 state 2",
+  "trace": null
+ }
+}

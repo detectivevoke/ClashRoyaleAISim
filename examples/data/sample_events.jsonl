@@ -1,0 +1,5 @@
+{"t":"play","tick":40,"team":0,"card":"hog-rider","tile":[14.5,13.0],"conf":0.92,"source":"vision"}
+{"t":"play","tick":60,"team":1,"card":"knight","tile":[14.5,19.0],"conf":0.88,"source":"vision"}
+{"t":"play","tick":180,"team":1,"card":"musketeer","tile":[9.0,24.0],"conf":0.81,"source":"vision"}
+{"t":"spell","tick":230,"team":0,"card":"fireball","tile":[9.0,24.0],"conf":0.64,"source":"inferred"}
+{"t":"play","tick":320,"team":0,"card":"ice-spirit","tile":[3.5,14.0],"conf":0.77,"source":"vision"}

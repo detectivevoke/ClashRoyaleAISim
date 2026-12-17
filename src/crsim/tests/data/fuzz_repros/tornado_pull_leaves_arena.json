@@ -1,0 +1,73 @@
+{
+ "type": "battle",
+ "seed": 99,
+ "engine_seed": 1015982192,
+ "decks": [
+  [
+   "SuperHogRiderTerry",
+   "Musketeer",
+   "WarmSpell",
+   "ElectroGiant",
+   "ArcherQueen",
+   "BarbLog",
+   "BossBandit",
+   "BombTower"
+  ],
+  [
+   "Mirror",
+   "MiniPekka",
+   "MergeMaiden",
+   "Zap",
+   "GoblinBarrel",
+   "Tornado",
+   "Heal",
+   "GoblinPartyHut"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 13,
+ "play_every": 6,
+ "illegal_share": 0.1,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "ArcherQueen",
+   1,
+   1000
+  ],
+  [
+   0,
+   "play",
+   1,
+   "Zap",
+   377,
+   18231
+  ],
+  [
+   6,
+   "play",
+   1,
+   "Tornado",
+   0,
+   1999
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "outside_arena|ArcherQueen",
+  "tick": 11,
+  "detail": "unit 7 ArcherQueen at -1,1998 state 4",
+  "trace": null
+ }
+}

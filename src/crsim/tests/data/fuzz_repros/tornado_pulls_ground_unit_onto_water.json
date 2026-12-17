@@ -1,0 +1,73 @@
+{
+ "type": "battle",
+ "seed": 1851,
+ "engine_seed": 1491567697,
+ "decks": [
+  [
+   "DarkWitch",
+   "Freeze",
+   "FireSpirits",
+   "SuperWitch",
+   "Log",
+   "Fisherman",
+   "Wallbreakers",
+   "Bats"
+  ],
+  [
+   "Tornado",
+   "MergeMaiden_Mounted",
+   "GoldenKnight",
+   "SkeletonArmy",
+   "Earthquake",
+   "Giant",
+   "SkeletonBalloon",
+   "BabyDragon"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 25,
+ "play_every": 10,
+ "illegal_share": 0.0,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "Wallbreakers",
+   12000,
+   14500
+  ],
+  [
+   0,
+   "play",
+   1,
+   "SkeletonBalloon",
+   8455,
+   20468
+  ],
+  [
+   10,
+   "play",
+   1,
+   "Tornado",
+   16999,
+   14999
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "ground_unit_clips_water|entered_in_state_1",
+  "tick": 23,
+  "detail": "unit 7 Wallbreaker at 15985,15080 (cell 31,30) state 1 for 2 ticks",
+  "trace": null
+ }
+}

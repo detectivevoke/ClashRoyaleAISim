@@ -1,0 +1,776 @@
+{
+ "harm": {
+  "AngryBarbarians": 3052,
+  "Archer": 448,
+  "Assassin": 1359,
+  "AxeMan": 1074,
+  "BabyDragon": 840,
+  "Balloon": 1280,
+  "Bats": 0,
+  "BattleHealer": 536,
+  "BattleRam": 1917,
+  "Bomber": 212,
+  "BossBandit": 1961,
+  "Bowler": 578,
+  "DarkPrince": 1596,
+  "DarkWitch": 1590,
+  "DartBarrell": 716,
+  "ElectroDragon": 576,
+  "ElectroGiant": 378,
+  "ElectroSpirit": 0,
+  "ElectroWizard": 936,
+  "EliteArcher": 540,
+  "ElixirGolem": 253,
+  "Firecracker": 320,
+  "Fisherman": 582,
+  "Ghost": 1052,
+  "Giant": 253,
+  "GiantSkeleton": 828,
+  "GoblinBarrel": 875,
+  "GoblinDrill": 0,
+  "GoblinGang": 1222,
+  "GoblinGiant": 1176,
+  "GoldenKnight": 840,
+  "Golem": 0,
+  "Graveyard": 0,
+  "HogRider": 1590,
+  "Hunter": 504,
+  "IceGolemite": 84,
+  "IceSpirits": 0,
+  "IceWizard": 356,
+  "InfernoDragon": 2428,
+  "Knight": 606,
+  "LavaHound": 142,
+  "LittlePrince": 520,
+  "MegaKnight": 1341,
+  "MegaMinion": 312,
+  "MightyMiner": 1192,
+  "Miner": 192,
+  "MiniPekka": 3020,
+  "MinionHorde": 2247,
+  "Minions": 535,
+  "Musketeer": 1090,
+  "Pekka": 842,
+  "Phoenix": 814,
+  "Prince": 2347,
+  "Princess": 672,
+  "RageBarbarian": 2304,
+  "RoyalGiant": 921,
+  "RoyalHogs": 1554,
+  "RoyalRecruits": 1596,
+  "SkeletonArmy": 2187,
+  "SkeletonDragons": 906,
+  "SkeletonKing": 612,
+  "Skeletons": 0,
+  "SpearGoblins": 405,
+  "ThreeMusketeers": 3052,
+  "Valkyrie": 798,
+  "Wallbreakers": 604,
+  "Witch": 1242,
+  "Wizard": 912,
+  "ZapMachine": 2662
+ },
+ "units": {
+  "AngryBarbarians": [
+   "AngryBarbarian"
+  ],
+  "Archer": [
+   "Archer"
+  ],
+  "Assassin": [
+   "Assassin"
+  ],
+  "AxeMan": [
+   "AxeMan"
+  ],
+  "BabyDragon": [
+   "BabyDragon"
+  ],
+  "Balloon": [
+   "Balloon"
+  ],
+  "Bats": [
+   "Bat"
+  ],
+  "BattleHealer": [
+   "BattleHealer"
+  ],
+  "BattleRam": [
+   "Barbarian",
+   "BattleRam"
+  ],
+  "Bomber": [
+   "Bomber"
+  ],
+  "BossBandit": [
+   "BossBandit"
+  ],
+  "Bowler": [
+   "Bowler"
+  ],
+  "DarkPrince": [
+   "DarkPrince"
+  ],
+  "DarkWitch": [
+   "Bat",
+   "DarkWitch"
+  ],
+  "DartBarrell": [
+   "DartBarrell"
+  ],
+  "ElectroDragon": [
+   "ElectroDragon"
+  ],
+  "ElectroGiant": [
+   "ElectroGiant"
+  ],
+  "ElectroSpirit": [
+   "ElectroSpirit"
+  ],
+  "ElectroWizard": [
+   "ElectroWizard"
+  ],
+  "EliteArcher": [
+   "EliteArcher"
+  ],
+  "ElixirGolem": [
+   "ElixirGolem1"
+  ],
+  "Firecracker": [
+   "Firecracker"
+  ],
+  "Fisherman": [
+   "Fisherman"
+  ],
+  "Ghost": [
+   "Ghost"
+  ],
+  "Giant": [
+   "Giant"
+  ],
+  "GiantSkeleton": [
+   "GiantSkeleton"
+  ],
+  "GoblinBarrel": [
+   "Goblin"
+  ],
+  "GoblinDrill": [
+   "Goblin",
+   "GoblinDrill"
+  ],
+  "GoblinGang": [
+   "Goblin",
+   "SpearGoblin"
+  ],
+  "GoblinGiant": [
+   "GoblinGiant",
+   "SpearGoblinGiant"
+  ],
+  "GoldenKnight": [
+   "GoldenKnight"
+  ],
+  "Golem": [
+   "Golem"
+  ],
+  "Graveyard": [
+   "Skeleton"
+  ],
+  "HogRider": [
+   "HogRider"
+  ],
+  "Hunter": [
+   "Hunter"
+  ],
+  "IceGolemite": [
+   "IceGolemite"
+  ],
+  "IceSpirits": [
+   "IceSpirits"
+  ],
+  "IceWizard": [
+   "IceWizard"
+  ],
+  "InfernoDragon": [
+   "InfernoDragon"
+  ],
+  "Knight": [
+   "Knight"
+  ],
+  "LavaHound": [
+   "LavaHound"
+  ],
+  "LittlePrince": [
+   "LittlePrince"
+  ],
+  "MegaKnight": [
+   "MegaKnight"
+  ],
+  "MegaMinion": [
+   "MegaMinion"
+  ],
+  "MightyMiner": [
+   "MightyMiner"
+  ],
+  "Miner": [
+   "Miner"
+  ],
+  "MiniPekka": [
+   "MiniPekka"
+  ],
+  "MinionHorde": [
+   "Minion"
+  ],
+  "Minions": [
+   "Minion"
+  ],
+  "Musketeer": [
+   "Musketeer"
+  ],
+  "Pekka": [
+   "Pekka"
+  ],
+  "Phoenix": [
+   "Phoenix",
+   "PhoenixEgg"
+  ],
+  "Prince": [
+   "Prince"
+  ],
+  "Princess": [
+   "Princess"
+  ],
+  "RageBarbarian": [
+   "RageBarbarian"
+  ],
+  "RoyalGiant": [
+   "RoyalGiant"
+  ],
+  "RoyalHogs": [
+   "RoyalHog"
+  ],
+  "RoyalRecruits": [
+   "Recruit"
+  ],
+  "SkeletonArmy": [
+   "Skeleton"
+  ],
+  "SkeletonDragons": [
+   "SkeletonDragon"
+  ],
+  "SkeletonKing": [
+   "SkeletonKing"
+  ],
+  "Skeletons": [
+   "Skeleton"
+  ],
+  "SpearGoblins": [
+   "SpearGoblin"
+  ],
+  "ThreeMusketeers": [
+   "ThreeMusketeer_Rework"
+  ],
+  "Valkyrie": [
+   "Valkyrie"
+  ],
+  "Wallbreakers": [
+   "Wallbreaker"
+  ],
+  "Witch": [
+   "Skeleton",
+   "Witch"
+  ],
+  "Wizard": [
+   "Wizard"
+  ],
+  "ZapMachine": [
+   "ZapMachine"
+  ]
+ },
+ "values": {
+  "AngryBarbarians": {
+   "Cannon": 13.76,
+   "Fireball": 8.5,
+   "IceSpirits": 6.92,
+   "IceSpirits+Skeletons": 12.77,
+   "Knight": 13.76,
+   "Log": 7.08,
+   "Musketeer": 14.01,
+   "Skeletons": 8.75
+  },
+  "Archer": {
+   "Cannon": 0.08,
+   "Knight": 1.01,
+   "Musketeer": 1.14,
+   "Skeletons": 0.32
+  },
+  "Assassin": {
+   "Cannon": 2.34,
+   "IceSpirits": 1.29,
+   "IceSpirits+Skeletons": 3.34,
+   "Knight": 4.35,
+   "Musketeer": 2.29,
+   "Skeletons": 3.58
+  },
+  "AxeMan": {
+   "Cannon": 1.54,
+   "IceSpirits": 0.72,
+   "IceSpirits+Skeletons": 2.54,
+   "Knight": 3.14,
+   "Musketeer": 3.13,
+   "Skeletons": 0.41
+  },
+  "BabyDragon": {
+   "IceSpirits": 0.32,
+   "Knight": 1.51,
+   "Musketeer": 1.98,
+   "Skeletons": 0.32
+  },
+  "Balloon": {
+   "Cannon": 3.33,
+   "IceSpirits": 1.84,
+   "IceSpirits+Skeletons": 1.44,
+   "Knight": 0.53,
+   "Musketeer": 6.46
+  },
+  "Bats": {},
+  "BattleHealer": {
+   "Cannon": 1.01,
+   "IceSpirits+Skeletons": 1.4,
+   "Knight": 2.24,
+   "Musketeer": 2.56,
+   "Skeletons": 1.78
+  },
+  "BattleRam": {
+   "Cannon": 5.54,
+   "Fireball": 0.07,
+   "IceSpirits": 2.15,
+   "IceSpirits+Skeletons": 6.26,
+   "Knight": 5.31,
+   "Musketeer": 5.34,
+   "Skeletons": 5.56
+  },
+  "Bomber": {
+   "Knight": 0.29,
+   "Musketeer": 0.83
+  },
+  "BossBandit": {
+   "Cannon": 2.26,
+   "IceSpirits": 0.93,
+   "IceSpirits+Skeletons": 3.77,
+   "Knight": 7.48,
+   "Musketeer": 3.26,
+   "Skeletons": 3.48
+  },
+  "Bowler": {
+   "Cannon": 1.9,
+   "Knight": 3.18,
+   "Musketeer": 2.38
+  },
+  "DarkPrince": {
+   "Cannon": 2.28,
+   "IceSpirits": 2.5,
+   "IceSpirits+Skeletons": 1.14,
+   "Knight": 5.56,
+   "Musketeer": 3.19,
+   "Skeletons": 2.14
+  },
+  "DarkWitch": {
+   "Cannon": 6.58,
+   "Fireball": 3.45,
+   "IceSpirits": 5.22,
+   "IceSpirits+Skeletons": 5.65,
+   "Knight": 5.96,
+   "Log": 3.54,
+   "Musketeer": 7.45,
+   "Skeletons": 5.1
+  },
+  "DartBarrell": {
+   "IceSpirits": 1.11,
+   "IceSpirits+Skeletons": 0.82,
+   "Knight": 0.61,
+   "Musketeer": 1.41,
+   "Skeletons": 0.41
+  },
+  "ElectroDragon": {
+   "IceSpirits": 0.83,
+   "IceSpirits+Skeletons": 0.59,
+   "Knight": 1.61,
+   "Musketeer": 0.77,
+   "Skeletons": 0.08
+  },
+  "ElectroGiant": {
+   "Cannon": 0.93,
+   "IceSpirits": 0.11,
+   "Knight": 0.19,
+   "Musketeer": 2.32
+  },
+  "ElectroSpirit": {
+   "Knight": 0.36
+  },
+  "ElectroWizard": {
+   "Cannon": 1.88,
+   "IceSpirits": 1.3,
+   "IceSpirits+Skeletons": 1.68,
+   "Knight": 2.7,
+   "Musketeer": 2.76,
+   "Skeletons": 1.76
+  },
+  "EliteArcher": {
+   "IceSpirits": 0.59,
+   "Knight": 1.21,
+   "Musketeer": 1.71,
+   "Skeletons": 1.12
+  },
+  "ElixirGolem": {
+   "IceSpirits": 0.21
+  },
+  "Firecracker": {
+   "IceSpirits": 0.26,
+   "Knight": 0.21,
+   "Musketeer": 0.15,
+   "Skeletons": 0.26
+  },
+  "Fisherman": {
+   "Cannon": 0.8,
+   "IceSpirits": 1.29,
+   "IceSpirits+Skeletons": 0.69,
+   "Knight": 1.53,
+   "Musketeer": 1.53,
+   "Skeletons": 1.29
+  },
+  "Ghost": {
+   "Cannon": 2.15,
+   "IceSpirits": 0.6,
+   "IceSpirits+Skeletons": 1.95,
+   "Knight": 3.81,
+   "Musketeer": 2.05,
+   "Skeletons": 2.95
+  },
+  "Giant": {
+   "Cannon": 0.3,
+   "IceSpirits+Skeletons": 1.09,
+   "Knight": 2.04,
+   "Musketeer": 2.75,
+   "Skeletons": 2.25
+  },
+  "GiantSkeleton": {
+   "Cannon": 2.9,
+   "IceSpirits": 0.28,
+   "IceSpirits+Skeletons": 2.17,
+   "Knight": 3.29,
+   "Musketeer": 2.72,
+   "Skeletons": 1.6
+  },
+  "GoblinBarrel": {
+   "Cannon": 0.6,
+   "IceSpirits": 0.97,
+   "IceSpirits+Skeletons": 1.15,
+   "Knight": 2.46,
+   "Log": 1.44,
+   "Musketeer": 2.46,
+   "Skeletons": 1.86
+  },
+  "GoblinDrill": {
+   "Knight": 0.23,
+   "Musketeer": 0.23
+  },
+  "GoblinGang": {
+   "Cannon": 2.31,
+   "Fireball": 0.8,
+   "IceSpirits": 1.58,
+   "IceSpirits+Skeletons": 1.09,
+   "Knight": 3.57,
+   "Log": 2.94,
+   "Musketeer": 3.21,
+   "Skeletons": 0.94
+  },
+  "GoblinGiant": {
+   "Cannon": 3.03,
+   "IceSpirits": 0.54,
+   "IceSpirits+Skeletons": 1.28,
+   "Knight": 4.2,
+   "Musketeer": 3.36,
+   "Skeletons": 1.32
+  },
+  "GoldenKnight": {
+   "Cannon": 2.54,
+   "IceSpirits": 0.57,
+   "IceSpirits+Skeletons": 1.79,
+   "Knight": 3.21,
+   "Musketeer": 3.7,
+   "Skeletons": 0.5
+  },
+  "Golem": {
+   "Cannon": 0.03,
+   "IceSpirits+Skeletons": 1.64,
+   "Knight": 2.21,
+   "Musketeer": 3.41,
+   "Skeletons": 2.64
+  },
+  "Graveyard": {},
+  "HogRider": {
+   "Cannon": 4.17,
+   "IceSpirits": 0.51,
+   "IceSpirits+Skeletons": 4.52,
+   "Knight": 3.42,
+   "Musketeer": 4.96,
+   "Skeletons": 4.27
+  },
+  "Hunter": {
+   "Cannon": 0.42,
+   "Knight": 0.55,
+   "Musketeer": 0.06
+  },
+  "IceGolemite": {
+   "Knight": 0.56,
+   "Musketeer": 0.56
+  },
+  "IceSpirits": {},
+  "IceWizard": {
+   "Cannon": 0.05,
+   "IceSpirits": 0.05,
+   "Knight": 1.1,
+   "Musketeer": 0.7,
+   "Skeletons": 0.05
+  },
+  "InfernoDragon": {
+   "Cannon": 6.27,
+   "Fireball": 5.43,
+   "IceSpirits": 6.88,
+   "IceSpirits+Skeletons": 7.87,
+   "Knight": 6.55,
+   "Musketeer": 9.43,
+   "Skeletons": 8.55
+  },
+  "Knight": {
+   "Cannon": 1.74,
+   "IceSpirits+Skeletons": 1.35,
+   "Knight": 2.32,
+   "Musketeer": 2.55,
+   "Skeletons": 1.0
+  },
+  "LavaHound": {
+   "Knight": 0.53,
+   "Musketeer": 4.26
+  },
+  "LittlePrince": {
+   "Cannon": 0.49,
+   "IceSpirits": 0.64,
+   "IceSpirits+Skeletons": 0.24,
+   "Knight": 1.51,
+   "Musketeer": 1.23,
+   "Skeletons": 1.04
+  },
+  "MegaKnight": {
+   "IceSpirits": 2.36,
+   "IceSpirits+Skeletons": 1.93,
+   "Knight": 5.58,
+   "Musketeer": 2.68,
+   "Skeletons": 1.25
+  },
+  "MegaMinion": {
+   "IceSpirits": 0.23,
+   "Knight": 0.17,
+   "Musketeer": 1.23,
+   "Skeletons": 0.43
+  },
+  "MightyMiner": {
+   "Cannon": 3.56,
+   "IceSpirits": 3.21,
+   "IceSpirits+Skeletons": 4.18,
+   "Knight": 3.4,
+   "Musketeer": 5.6,
+   "Skeletons": 3.78
+  },
+  "Miner": {
+   "Knight": 0.49,
+   "Musketeer": 0.86
+  },
+  "MiniPekka": {
+   "Cannon": 9.11,
+   "Fireball": 2.17,
+   "IceSpirits": 2.2,
+   "IceSpirits+Skeletons": 10.31,
+   "Knight": 9.55,
+   "Log": 1.34,
+   "Musketeer": 9.14,
+   "Skeletons": 8.14
+  },
+  "MinionHorde": {
+   "Cannon": 2.04,
+   "Fireball": 6.5,
+   "IceSpirits": 4.83,
+   "IceSpirits+Skeletons": 5.52,
+   "Knight": 4.24,
+   "Musketeer": 7.14,
+   "Skeletons": 1.94
+  },
+  "Minions": {
+   "IceSpirits": 1.1,
+   "IceSpirits+Skeletons": 0.5,
+   "Knight": 1.01,
+   "Musketeer": 1.68,
+   "Skeletons": 0.26
+  },
+  "Musketeer": {
+   "Cannon": 1.29,
+   "Fireball": 0.29,
+   "IceSpirits": 1.57,
+   "IceSpirits+Skeletons": 2.29,
+   "Knight": 3.17,
+   "Musketeer": 2.57,
+   "Skeletons": 2.43
+  },
+  "Pekka": {
+   "Cannon": 2.28,
+   "IceSpirits+Skeletons": 2.52,
+   "Knight": 1.81,
+   "Musketeer": 2.84,
+   "Skeletons": 2.91
+  },
+  "Phoenix": {
+   "Cannon": 0.2,
+   "Fireball": 2.2,
+   "IceSpirits": 1.74,
+   "IceSpirits+Skeletons": 3.11,
+   "Knight": 2.75,
+   "Musketeer": 6.2,
+   "Skeletons": 2.81
+  },
+  "Prince": {
+   "Cannon": 2.77,
+   "IceSpirits": 3.9,
+   "IceSpirits+Skeletons": 6.75,
+   "Knight": 8.11,
+   "Musketeer": 4.95,
+   "Skeletons": 5.58
+  },
+  "Princess": {
+   "Fireball": 0.98,
+   "IceSpirits": 1.59,
+   "IceSpirits+Skeletons": 2.98,
+   "Knight": 4.85,
+   "Log": 3.78,
+   "Musketeer": 5.07,
+   "Skeletons": 3.32
+  },
+  "RageBarbarian": {
+   "Cannon": 6.06,
+   "Fireball": 1.96,
+   "IceSpirits": 1.94,
+   "IceSpirits+Skeletons": 5.97,
+   "Knight": 7.09,
+   "Log": 0.94,
+   "Musketeer": 6.5,
+   "Skeletons": 3.95
+  },
+  "RoyalGiant": {
+   "Cannon": 2.63,
+   "IceSpirits+Skeletons": 3.55,
+   "Knight": 3.45,
+   "Musketeer": 3.93,
+   "Skeletons": 3.53
+  },
+  "RoyalHogs": {
+   "Cannon": 3.96,
+   "Fireball": 3.46,
+   "IceSpirits": 0.82,
+   "IceSpirits+Skeletons": 4.37,
+   "Knight": 3.89,
+   "Log": 0.27,
+   "Musketeer": 4.86,
+   "Skeletons": 3.42
+  },
+  "RoyalRecruits": {
+   "Cannon": 4.44,
+   "IceSpirits": 1.85,
+   "IceSpirits+Skeletons": 2.42,
+   "Knight": 3.98,
+   "Log": 1.78,
+   "Musketeer": 4.19,
+   "Skeletons": 1.09
+  },
+  "SkeletonArmy": {
+   "Cannon": 6.87,
+   "Fireball": 5.0,
+   "IceSpirits": 8.0,
+   "IceSpirits+Skeletons": 7.08,
+   "Knight": 7.4,
+   "Log": 7.14,
+   "Musketeer": 8.04,
+   "Skeletons": 5.45
+  },
+  "SkeletonDragons": {
+   "IceSpirits": 1.43,
+   "IceSpirits+Skeletons": 1.02,
+   "Knight": 1.84,
+   "Musketeer": 1.83,
+   "Skeletons": 0.78
+  },
+  "SkeletonKing": {
+   "Cannon": 1.89,
+   "IceSpirits+Skeletons": 0.08,
+   "Knight": 2.93,
+   "Musketeer": 2.72
+  },
+  "Skeletons": {},
+  "SpearGoblins": {
+   "IceSpirits": 0.27,
+   "Knight": 0.72,
+   "Musketeer": 0.96,
+   "Skeletons": 0.27
+  },
+  "ThreeMusketeers": {
+   "Cannon": 8.78,
+   "Fireball": 16.43,
+   "IceSpirits": 8.46,
+   "IceSpirits+Skeletons": 12.56,
+   "Knight": 11.99,
+   "Log": 8.79,
+   "Musketeer": 10.85,
+   "Skeletons": 8.1
+  },
+  "Valkyrie": {
+   "Cannon": 2.04,
+   "IceSpirits": 0.28,
+   "Knight": 2.82,
+   "Musketeer": 2.1
+  },
+  "Wallbreakers": {
+   "Cannon": 0.41,
+   "IceSpirits": 0.19,
+   "IceSpirits+Skeletons": 0.77,
+   "Knight": 1.82,
+   "Log": 0.51,
+   "Musketeer": 1.67,
+   "Skeletons": 1.57
+  },
+  "Witch": {
+   "Cannon": 3.41,
+   "Fireball": 1.68,
+   "IceSpirits": 3.09,
+   "IceSpirits+Skeletons": 2.62,
+   "Knight": 4.58,
+   "Log": 2.23,
+   "Musketeer": 3.12,
+   "Skeletons": 1.83
+  },
+  "Wizard": {
+   "Cannon": 0.65,
+   "IceSpirits": 0.2,
+   "IceSpirits+Skeletons": 0.39,
+   "Knight": 2.55,
+   "Musketeer": 1.2,
+   "Skeletons": 0.4
+  },
+  "ZapMachine": {
+   "Cannon": 3.73,
+   "Fireball": 2.73,
+   "IceSpirits": 4.69,
+   "IceSpirits+Skeletons": 8.8,
+   "Knight": 8.96,
+   "Musketeer": 1.23,
+   "Skeletons": 4.23
+  }
+ }
+}

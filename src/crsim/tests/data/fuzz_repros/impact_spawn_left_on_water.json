@@ -1,0 +1,57 @@
+{
+ "type": "battle",
+ "seed": 848,
+ "engine_seed": 1186937213,
+ "decks": [
+  [
+   "ElectroSpirit",
+   "Bomber",
+   "BabyDragon",
+   "ElixirGolem",
+   "Cannon",
+   "InfernoTower",
+   "SpearGoblins",
+   "Mirror"
+  ],
+  [
+   "EliteArcher",
+   "RoyalDelivery",
+   "Rage",
+   "Tornado",
+   "GlobalLightning",
+   "SkeletonDragons",
+   "MegaMinion",
+   "MovingCannon"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 8,
+ "play_every": 3,
+ "illegal_share": 0.1,
+ "actions": [
+  [
+   0,
+   "play",
+   1,
+   "RoyalDelivery",
+   17328,
+   15352
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "ground_unit_in_water|spawned_in_water",
+  "tick": 6,
+  "detail": "unit 8 DeliveryRecruit at 17328,15352 (cell 34,30) state 4 for 2 ticks",
+  "trace": null
+ }
+}

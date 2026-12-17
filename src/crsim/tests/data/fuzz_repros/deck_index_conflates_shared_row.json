@@ -1,0 +1,57 @@
+{
+ "type": "battle",
+ "seed": 1258,
+ "engine_seed": 1861438930,
+ "decks": [
+  [
+   "Minions",
+   "Clone",
+   "Musketeer",
+   "SuperHogRider",
+   "SkeletonDragons",
+   "Fisherman",
+   "MinionHorde",
+   "SuperEliteArcher"
+  ],
+  [
+   "Tombstone",
+   "DartBarrell",
+   "RageBarbarian",
+   "Minions",
+   "GoblinDrill",
+   "FireSpirits",
+   "ThreeMusketeers",
+   "Fireball"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 2,
+ "play_every": 6,
+ "illegal_share": 0.1,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "Minions",
+   15992,
+   7165
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "play_cost_mismatch|Minion",
+  "tick": 0,
+  "detail": "side 0 Minions spent 50000, play_cost 3",
+  "trace": null
+ }
+}

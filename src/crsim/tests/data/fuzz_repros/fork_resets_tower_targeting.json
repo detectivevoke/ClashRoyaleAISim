@@ -1,0 +1,61 @@
+{
+ "type": "battle",
+ "seed": 1423,
+ "engine_seed": 419987556,
+ "decks": [
+  [
+   "BabyDragon",
+   "ArcherQueen",
+   "Elixir Collector",
+   "ThreeMusketeers",
+   "Arrows",
+   "Balloon",
+   "BossBandit",
+   "BattleHealer"
+  ],
+  [
+   "RamRider",
+   "ElectroGiant",
+   "Firecracker",
+   "FirespiritHut",
+   "DarkMagic",
+   "Ghost",
+   "Wallbreakers",
+   "Witch"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 267,
+ "play_every": 6,
+ "illegal_share": 0.25,
+ "actions": [
+  [
+   12,
+   "play",
+   1,
+   "Ghost",
+   8279,
+   27096
+  ]
+ ],
+ "fork": {
+  "tick": 127,
+  "steps": 141,
+  "actions": []
+ },
+ "determinism": false,
+ "expect": {
+  "signature": "fork_fidelity|PrincessTower",
+  "tick": 265,
+  "detail": "a fork (made at tick 127) stepped with the original's actions diverged at tick 265: unit 1: original ('PrincessTower', 3500, 6500, 0, 2789, False), fork ('PrincessTower', 3500, 6500, 2, 2789, False)",
+  "trace": null
+ }
+}

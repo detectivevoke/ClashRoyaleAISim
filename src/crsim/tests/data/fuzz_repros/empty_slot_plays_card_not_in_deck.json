@@ -1,0 +1,73 @@
+{
+ "type": "battle",
+ "seed": 281,
+ "engine_seed": 790960549,
+ "decks": [
+  [
+   "Hunter",
+   "GoblinCage",
+   "Earthquake",
+   "Mortar",
+   "Ghost",
+   "AxeMan",
+   "Pekka",
+   "IceWizard"
+  ],
+  [
+   "Log",
+   "GlobalClone",
+   "Mortar",
+   "Rocket",
+   "GoblinPartyRocket",
+   "Pekka",
+   "ElectroSpirit",
+   "Firecracker"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 11,
+ "play_every": 3,
+ "illegal_share": 0.1,
+ "actions": [
+  [
+   0,
+   "play",
+   1,
+   "Log",
+   9986,
+   22473
+  ],
+  [
+   3,
+   "play",
+   1,
+   "Firecracker",
+   17749,
+   30000
+  ],
+  [
+   9,
+   "play",
+   1,
+   "FireSpirits",
+   12895,
+   20990
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "illegal_play_accepted|card_not_in_deck",
+  "tick": 9,
+  "detail": "side 1 FireSpirits at 12895,20990 accepted (card_not_in_deck)",
+  "trace": null
+ }
+}

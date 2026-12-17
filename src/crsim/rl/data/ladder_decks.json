@@ -1,0 +1,2003 @@
+{
+ "source": "deckshop.pro best-decks pages (home, /best-decks/, /best-decks/with/<card> for every card), fetched 2026-12-02",
+ "decks": [
+  {
+   "cards": [
+    "Balloon",
+    "RageBarbarian",
+    "Bowler",
+    "InfernoDragon",
+    "BabyDragon",
+    "Freeze",
+    "Tornado",
+    "BarbLog"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "balloon,lumberjack,bowler,inferno-dragon,baby-dragon,freeze,tornado,barbarian-barrel",
+   "win": "Balloon",
+   "name": "Balloon ladder #1"
+  },
+  {
+   "cards": [
+    "Balloon",
+    "RageBarbarian",
+    "Bowler",
+    "InfernoDragon",
+    "ElectroDragon",
+    "Freeze",
+    "Tornado",
+    "BarbLog"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "balloon,lumberjack,bowler,inferno-dragon,electro-dragon,freeze,tornado,barbarian-barrel",
+   "win": "Balloon",
+   "name": "Balloon ladder #2"
+  },
+  {
+   "cards": [
+    "Balloon",
+    "Miner",
+    "IceGolemite",
+    "Musketeer",
+    "Bats",
+    "BombTower",
+    "BarbLog",
+    "Snowball"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "balloon,miner,ice-golem,musketeer,bats,bomb-tower,barbarian-barrel,giant-snowball",
+   "win": "Balloon",
+   "name": "Balloon ladder #3"
+  },
+  {
+   "cards": [
+    "BattleRam",
+    "Pekka",
+    "Ghost",
+    "Assassin",
+    "ElectroWizard",
+    "EliteArcher",
+    "Fireball",
+    "Zap"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "battle-ram,pekka,royal-ghost,bandit,electro-wizard,magic-archer,fireball,zap",
+   "win": "BattleRam",
+   "name": "BattleRam ladder #1"
+  },
+  {
+   "cards": [
+    "BattleRam",
+    "Pekka",
+    "Ghost",
+    "Assassin",
+    "ElectroWizard",
+    "EliteArcher",
+    "Poison",
+    "Zap"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "battle-ram,pekka,royal-ghost,bandit,electro-wizard,magic-archer,poison,zap",
+   "win": "BattleRam",
+   "name": "BattleRam ladder #2"
+  },
+  {
+   "cards": [
+    "Archer",
+    "Berserker",
+    "Tesla",
+    "Xbow",
+    "Skeletons",
+    "ElectroSpirit",
+    "Rocket",
+    "Log"
+   ],
+   "evolutions": [
+    "Archer",
+    "Tesla"
+   ],
+   "heroes": [
+    "Berserker"
+   ],
+   "slug": "evo-archers,hero-berserker,evo-tesla,x-bow,skeletons,electro-spirit,rocket,the-log",
+   "win": "Xbow",
+   "name": "Xbow ladder #1"
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "MiniPekka",
+    "GoblinCage",
+    "ElectroGiant",
+    "IceWizard",
+    "Lightning",
+    "Tornado",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "BabyDragon",
+    "GoblinCage"
+   ],
+   "heroes": [
+    "MiniPekka"
+   ],
+   "slug": "evo-baby-dragon,hero-mini-pekka,evo-goblin-cage,electro-giant,ice-wizard,lightning,tornado,barbarian-barrel",
+   "win": "ElectroGiant",
+   "name": "ElectroGiant ladder #1"
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "Valkyrie",
+    "MegaMinion",
+    "LavaHound",
+    "SkeletonWarriors",
+    "Tombstone",
+    "Lightning",
+    "Arrows"
+   ],
+   "evolutions": [
+    "BabyDragon"
+   ],
+   "heroes": [
+    "Valkyrie",
+    "MegaMinion"
+   ],
+   "slug": "evo-baby-dragon,hero-valkyrie,hero-mega-minion,lava-hound,guards,tombstone,lightning,arrows",
+   "win": "LavaHound",
+   "name": "LavaHound ladder #1"
+  },
+  {
+   "cards": [
+    "Bats",
+    "Balloon",
+    "Skeletons",
+    "Miner",
+    "GiantSkeleton",
+    "Fisherman",
+    "Hunter",
+    "Snowball"
+   ],
+   "evolutions": [
+    "Bats",
+    "Skeletons"
+   ],
+   "heroes": [
+    "Balloon"
+   ],
+   "slug": "evo-bats,hero-balloon,evo-skeletons,miner,giant-skeleton,fisherman,hunter,giant-snowball",
+   "win": "Balloon",
+   "name": "Balloon ladder #4"
+  },
+  {
+   "cards": [
+    "Bats",
+    "MiniPekka",
+    "Zap",
+    "Giant",
+    "ZapMachine",
+    "DarkPrince",
+    "ElectroWizard",
+    "Rage"
+   ],
+   "evolutions": [
+    "Bats",
+    "Zap"
+   ],
+   "heroes": [
+    "MiniPekka"
+   ],
+   "slug": "evo-bats,hero-mini-pekka,evo-zap,giant,sparky,dark-prince,electro-wizard,rage",
+   "win": "Giant",
+   "name": "Giant ladder #1"
+  },
+  {
+   "cards": [
+    "BattleRam",
+    "ArcherQueen",
+    "Barbarians",
+    "Ghost",
+    "Assassin",
+    "Heal",
+    "Elixir Collector",
+    "Arrows"
+   ],
+   "evolutions": [
+    "BattleRam",
+    "Barbarians"
+   ],
+   "heroes": [],
+   "slug": "evo-battle-ram,archer-queen,evo-barbarians,royal-ghost,bandit,heal-spirit,elixir-collector,arrows",
+   "win": "BattleRam",
+   "name": "BattleRam ladder #3"
+  },
+  {
+   "cards": [
+    "BattleRam",
+    "ArcherQueen",
+    "Barbarians",
+    "Ghost",
+    "FirespiritHut",
+    "Heal",
+    "Elixir Collector",
+    "Arrows"
+   ],
+   "evolutions": [
+    "BattleRam",
+    "Barbarians"
+   ],
+   "heroes": [],
+   "slug": "evo-battle-ram,archer-queen,evo-barbarians,royal-ghost,furnace,heal-spirit,elixir-collector,arrows",
+   "win": "BattleRam",
+   "name": "BattleRam ladder #4"
+  },
+  {
+   "cards": [
+    "BattleRam",
+    "Bowler",
+    "RageBarbarian",
+    "GiantSkeleton",
+    "Assassin",
+    "WitchMother",
+    "MiniSparkys",
+    "Arrows"
+   ],
+   "evolutions": [
+    "BattleRam",
+    "RageBarbarian"
+   ],
+   "heroes": [
+    "Bowler"
+   ],
+   "slug": "evo-battle-ram,hero-bowler,evo-lumberjack,giant-skeleton,bandit,mother-witch,zappies,arrows",
+   "win": "BattleRam",
+   "name": "BattleRam ladder #5"
+  },
+  {
+   "cards": [
+    "BattleRam",
+    "IceWizard",
+    "Ghost",
+    "GiantSkeleton",
+    "WitchMother",
+    "MiniSparkys",
+    "Vines",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "BattleRam",
+    "Ghost"
+   ],
+   "heroes": [
+    "IceWizard"
+   ],
+   "slug": "evo-battle-ram,hero-ice-wizard,evo-royal-ghost,giant-skeleton,mother-witch,zappies,vines,barbarian-barrel",
+   "win": "BattleRam",
+   "name": "BattleRam ladder #6"
+  },
+  {
+   "cards": [
+    "BattleRam",
+    "Wizard",
+    "Ghost",
+    "Pekka",
+    "Assassin",
+    "ElectroWizard",
+    "Arrows",
+    "Zap"
+   ],
+   "evolutions": [
+    "BattleRam",
+    "Ghost"
+   ],
+   "heroes": [
+    "Wizard"
+   ],
+   "slug": "evo-battle-ram,hero-wizard,evo-royal-ghost,pekka,bandit,electro-wizard,arrows,zap",
+   "win": "BattleRam",
+   "name": "BattleRam ladder #7"
+  },
+  {
+   "cards": [
+    "ElectroDragon",
+    "ElixirGolem",
+    "Firecracker",
+    "GiantSkeleton",
+    "MovingCannon",
+    "Rocket",
+    "Poison",
+    "Tornado"
+   ],
+   "evolutions": [
+    "ElectroDragon",
+    "Firecracker"
+   ],
+   "heroes": [],
+   "slug": "evo-electro-dragon,elixir-golem,evo-firecracker,giant-skeleton,cannon-cart,rocket,poison,tornado",
+   "win": "ElixirGolem",
+   "name": "ElixirGolem ladder #1"
+  },
+  {
+   "cards": [
+    "ElectroGiant",
+    "Goblinstein",
+    "ElectroDragon",
+    "IceWizard",
+    "Goblins",
+    "GoblinCage",
+    "Lightning",
+    "Tornado"
+   ],
+   "evolutions": [
+    "ElectroGiant",
+    "ElectroDragon"
+   ],
+   "heroes": [],
+   "slug": "evo-electro-giant,goblinstein,evo-electro-dragon,ice-wizard,goblins,goblin-cage,lightning,tornado",
+   "win": "ElectroGiant",
+   "name": "ElectroGiant ladder #2"
+  },
+  {
+   "cards": [
+    "ElectroGiant",
+    "BarbLog",
+    "BabyDragon",
+    "Knight",
+    "Bowler",
+    "GoblinCage",
+    "Lightning",
+    "Tornado"
+   ],
+   "evolutions": [
+    "ElectroGiant",
+    "BabyDragon"
+   ],
+   "heroes": [
+    "BarbLog"
+   ],
+   "slug": "evo-electro-giant,hero-barbarian-barrel,evo-baby-dragon,knight,bowler,goblin-cage,lightning,tornado",
+   "win": "ElectroGiant",
+   "name": "ElectroGiant ladder #3"
+  },
+  {
+   "cards": [
+    "ElectroGiant",
+    "Bowler",
+    "InfernoDragon",
+    "ElectroWizard",
+    "BabyDragon",
+    "Cannon",
+    "Lightning",
+    "Tornado"
+   ],
+   "evolutions": [
+    "ElectroGiant",
+    "InfernoDragon"
+   ],
+   "heroes": [
+    "Bowler"
+   ],
+   "slug": "evo-electro-giant,hero-bowler,evo-inferno-dragon,electro-wizard,baby-dragon,cannon,lightning,tornado",
+   "win": "ElectroGiant",
+   "name": "ElectroGiant ladder #4"
+  },
+  {
+   "cards": [
+    "AxeMan",
+    "Balloon",
+    "Zap",
+    "Miner",
+    "GiantSkeleton",
+    "SkeletonWarriors",
+    "BombTower",
+    "Vines"
+   ],
+   "evolutions": [
+    "AxeMan",
+    "Zap"
+   ],
+   "heroes": [
+    "Balloon"
+   ],
+   "slug": "evo-executioner,hero-balloon,evo-zap,miner,giant-skeleton,guards,bomb-tower,vines",
+   "win": "Balloon",
+   "name": "Balloon ladder #5"
+  },
+  {
+   "cards": [
+    "AxeMan",
+    "DarkPrince",
+    "Zap",
+    "HogRider",
+    "MiniPekka",
+    "SkeletonArmy",
+    "InfernoTower",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "AxeMan",
+    "Zap"
+   ],
+   "heroes": [
+    "DarkPrince"
+   ],
+   "slug": "evo-executioner,hero-dark-prince,evo-zap,hog-rider,mini-pekka,skeleton-army,inferno-tower,barbarian-barrel",
+   "win": "HogRider",
+   "name": "HogRider ladder #1"
+  },
+  {
+   "cards": [
+    "AxeMan",
+    "SkeletonKing",
+    "SkeletonArmy",
+    "ElixirGolem",
+    "DarkWitch",
+    "Rage",
+    "DarkMagic",
+    "Arrows"
+   ],
+   "evolutions": [
+    "AxeMan",
+    "SkeletonArmy"
+   ],
+   "heroes": [],
+   "slug": "evo-executioner,skeleton-king,evo-skeleton-army,elixir-golem,night-witch,rage,void,arrows",
+   "win": "SkeletonKing",
+   "name": "SkeletonKing ladder #1"
+  },
+  {
+   "cards": [
+    "Firecracker",
+    "Graveyard",
+    "GiantSkeleton",
+    "MovingCannon",
+    "BabyDragon",
+    "Freeze",
+    "Poison",
+    "Tornado"
+   ],
+   "evolutions": [
+    "Firecracker"
+   ],
+   "heroes": [],
+   "slug": "evo-firecracker,graveyard,giant-skeleton,cannon-cart,baby-dragon,freeze,poison,tornado",
+   "win": "Graveyard",
+   "name": "Graveyard ladder #1"
+  },
+  {
+   "cards": [
+    "FirespiritHut",
+    "Bowler",
+    "Mirror",
+    "GoblinBarrel",
+    "Goblins",
+    "Cannon",
+    "Fireball",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "FirespiritHut",
+    "Mirror"
+   ],
+   "heroes": [
+    "Bowler"
+   ],
+   "slug": "evo-furnace,hero-bowler,evo-mirror,goblin-barrel,goblins,cannon,fireball,barbarian-barrel",
+   "win": "Bowler",
+   "name": "Bowler ladder #1"
+  },
+  {
+   "cards": [
+    "Giant",
+    "MiniPekka",
+    "Musketeer",
+    "ZapMachine",
+    "GoblinGang",
+    "Rage",
+    "Lightning",
+    "Zap"
+   ],
+   "evolutions": [
+    "Giant",
+    "Musketeer"
+   ],
+   "heroes": [
+    "MiniPekka"
+   ],
+   "slug": "evo-giant,hero-mini-pekka,evo-musketeer,sparky,goblin-gang,rage,lightning,zap",
+   "win": "Giant",
+   "name": "Giant ladder #2"
+  },
+  {
+   "cards": [
+    "GoblinBarrel",
+    "Goblinstein",
+    "RoyalRecruits",
+    "MovingCannon",
+    "BlowdartGoblin",
+    "GoblinGang",
+    "Cannon",
+    "Arrows"
+   ],
+   "evolutions": [
+    "GoblinBarrel",
+    "RoyalRecruits"
+   ],
+   "heroes": [],
+   "slug": "evo-goblin-barrel,goblinstein,evo-royal-recruits,cannon-cart,dart-goblin,goblin-gang,cannon,arrows",
+   "win": "GoblinBarrel",
+   "name": "GoblinBarrel ladder #1"
+  },
+  {
+   "cards": [
+    "GoblinBarrel",
+    "Berserker",
+    "Wallbreakers",
+    "EliteArcher",
+    "FireSpirits",
+    "IceSpirits",
+    "BombTower",
+    "RoyalDelivery"
+   ],
+   "evolutions": [
+    "GoblinBarrel",
+    "Wallbreakers"
+   ],
+   "heroes": [
+    "Berserker"
+   ],
+   "slug": "evo-goblin-barrel,hero-berserker,evo-wall-breakers,magic-archer,fire-spirit,ice-spirit,bomb-tower,royal-delivery",
+   "win": "GoblinBarrel",
+   "name": "GoblinBarrel ladder #2"
+  },
+  {
+   "cards": [
+    "GoblinBarrel",
+    "Valkyrie",
+    "SkeletonArmy",
+    "BlowdartGoblin",
+    "IceSpirits",
+    "Cannon",
+    "Rocket",
+    "Log"
+   ],
+   "evolutions": [
+    "GoblinBarrel",
+    "SkeletonArmy"
+   ],
+   "heroes": [
+    "Valkyrie"
+   ],
+   "slug": "evo-goblin-barrel,hero-valkyrie,evo-skeleton-army,dart-goblin,ice-spirit,cannon,rocket,the-log",
+   "win": "GoblinBarrel",
+   "name": "GoblinBarrel ladder #3"
+  },
+  {
+   "cards": [
+    "GoblinBarrel",
+    "Princess",
+    "Knight",
+    "GoblinGang",
+    "IceSpirits",
+    "InfernoTower",
+    "Rocket",
+    "Log"
+   ],
+   "evolutions": [
+    "GoblinBarrel",
+    "Knight"
+   ],
+   "heroes": [],
+   "slug": "evo-goblin-barrel,princess,evo-knight,goblin-gang,ice-spirit,inferno-tower,rocket,the-log",
+   "win": "GoblinBarrel",
+   "name": "GoblinBarrel ladder #4"
+  },
+  {
+   "cards": [
+    "GoblinDrill",
+    "Goblinstein",
+    "BlowdartGoblin",
+    "Skeletons",
+    "FireSpirits",
+    "Cannon",
+    "Poison",
+    "Log"
+   ],
+   "evolutions": [
+    "GoblinDrill"
+   ],
+   "heroes": [],
+   "slug": "evo-goblin-drill,goblinstein,dart-goblin,skeletons,fire-spirit,cannon,poison,the-log",
+   "win": "GoblinDrill",
+   "name": "GoblinDrill ladder #1"
+  },
+  {
+   "cards": [
+    "GoblinDrill",
+    "Knight",
+    "Skeletons",
+    "GoblinDemolisher",
+    "FireSpirits",
+    "Tesla",
+    "Poison",
+    "Log"
+   ],
+   "evolutions": [
+    "GoblinDrill",
+    "Skeletons"
+   ],
+   "heroes": [
+    "Knight"
+   ],
+   "slug": "evo-goblin-drill,hero-knight,evo-skeletons,goblin-demolisher,fire-spirit,tesla,poison,the-log",
+   "win": "GoblinDrill",
+   "name": "GoblinDrill ladder #2"
+  },
+  {
+   "cards": [
+    "GoblinDrill",
+    "DarkWitch",
+    "MegaKnight",
+    "Bats",
+    "BlowdartGoblin",
+    "Skeletons",
+    "FireSpirits",
+    "Arrows"
+   ],
+   "evolutions": [
+    "GoblinDrill",
+    "MegaKnight"
+   ],
+   "heroes": [],
+   "slug": "evo-goblin-drill,night-witch,evo-mega-knight,bats,dart-goblin,skeletons,fire-spirit,arrows",
+   "win": "GoblinDrill",
+   "name": "GoblinDrill ladder #3"
+  },
+  {
+   "cards": [
+    "GoblinDrill",
+    "Valkyrie",
+    "FirespiritHut",
+    "Skeletons",
+    "FireSpirits",
+    "Cannon",
+    "Poison",
+    "Snowball"
+   ],
+   "evolutions": [
+    "GoblinDrill",
+    "FirespiritHut"
+   ],
+   "heroes": [],
+   "slug": "evo-goblin-drill,valkyrie,evo-furnace,skeletons,fire-spirit,cannon,poison,giant-snowball",
+   "win": "GoblinDrill",
+   "name": "GoblinDrill ladder #4"
+  },
+  {
+   "cards": [
+    "InfernoDragon",
+    "BarbLog",
+    "GoldenKnight",
+    "ElectroGiant",
+    "Bowler",
+    "GoblinHut",
+    "Lightning",
+    "Tornado"
+   ],
+   "evolutions": [
+    "InfernoDragon"
+   ],
+   "heroes": [
+    "BarbLog"
+   ],
+   "slug": "evo-inferno-dragon,hero-barbarian-barrel,golden-knight,electro-giant,bowler,goblin-hut,lightning,tornado",
+   "win": "ElectroGiant",
+   "name": "ElectroGiant ladder #5"
+  },
+  {
+   "cards": [
+    "InfernoDragon",
+    "Bowler",
+    "GoblinCage",
+    "Graveyard",
+    "Knight",
+    "BabyDragon",
+    "Freeze",
+    "Tornado"
+   ],
+   "evolutions": [
+    "InfernoDragon",
+    "GoblinCage"
+   ],
+   "heroes": [
+    "Bowler"
+   ],
+   "slug": "evo-inferno-dragon,hero-bowler,evo-goblin-cage,graveyard,knight,baby-dragon,freeze,tornado",
+   "win": "Bowler",
+   "name": "Bowler ladder #2"
+  },
+  {
+   "cards": [
+    "InfernoDragon",
+    "Valkyrie",
+    "Bats",
+    "Miner",
+    "LavaHound",
+    "SkeletonDragons",
+    "SkeletonArmy",
+    "Arrows"
+   ],
+   "evolutions": [
+    "InfernoDragon",
+    "Bats"
+   ],
+   "heroes": [
+    "Valkyrie"
+   ],
+   "slug": "evo-inferno-dragon,hero-valkyrie,evo-bats,miner,lava-hound,skeleton-dragons,skeleton-army,arrows",
+   "win": "Miner",
+   "name": "Miner ladder #1"
+  },
+  {
+   "cards": [
+    "Knight",
+    "ArcherQueen",
+    "Cannon",
+    "Xbow",
+    "Skeletons",
+    "ElectroSpirit",
+    "Fireball",
+    "Log"
+   ],
+   "evolutions": [
+    "Knight",
+    "Cannon"
+   ],
+   "heroes": [],
+   "slug": "evo-knight,archer-queen,evo-cannon,x-bow,skeletons,electro-spirit,fireball,the-log",
+   "win": "ArcherQueen",
+   "name": "ArcherQueen ladder #1"
+  },
+  {
+   "cards": [
+    "Knight",
+    "Graveyard",
+    "GoblinCage",
+    "IceWizard",
+    "BabyDragon",
+    "Poison",
+    "Tornado",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "Knight",
+    "GoblinCage"
+   ],
+   "heroes": [],
+   "slug": "evo-knight,graveyard,evo-goblin-cage,ice-wizard,baby-dragon,poison,tornado,barbarian-barrel",
+   "win": "Graveyard",
+   "name": "Graveyard ladder #2"
+  },
+  {
+   "cards": [
+    "Knight",
+    "IceWizard",
+    "Graveyard",
+    "FirespiritHut",
+    "Skeletons",
+    "GoblinHut",
+    "Poison",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "Knight"
+   ],
+   "heroes": [
+    "IceWizard"
+   ],
+   "slug": "evo-knight,hero-ice-wizard,graveyard,furnace,skeletons,goblin-hut,poison,barbarian-barrel",
+   "win": "Graveyard",
+   "name": "Graveyard ladder #3"
+  },
+  {
+   "cards": [
+    "Knight",
+    "MegaMinion",
+    "Archer",
+    "Graveyard",
+    "Bowler",
+    "Tombstone",
+    "Freeze",
+    "Arrows"
+   ],
+   "evolutions": [
+    "Knight",
+    "Archer"
+   ],
+   "heroes": [
+    "MegaMinion"
+   ],
+   "slug": "evo-knight,hero-mega-minion,evo-archers,graveyard,bowler,tombstone,freeze,arrows",
+   "win": "Graveyard",
+   "name": "Graveyard ladder #4"
+  },
+  {
+   "cards": [
+    "Knight",
+    "LittlePrince",
+    "Archer",
+    "ElectroGiant",
+    "Bowler",
+    "Cannon",
+    "Lightning",
+    "Tornado"
+   ],
+   "evolutions": [
+    "Knight",
+    "Archer"
+   ],
+   "heroes": [],
+   "slug": "evo-knight,little-prince,evo-archers,electro-giant,bowler,cannon,lightning,tornado",
+   "win": "ElectroGiant",
+   "name": "ElectroGiant ladder #6"
+  },
+  {
+   "cards": [
+    "MegaKnight",
+    "ArcherQueen",
+    "Bats",
+    "Miner",
+    "MiniPekka",
+    "GoblinGang",
+    "Log",
+    "Zap"
+   ],
+   "evolutions": [
+    "MegaKnight",
+    "Bats"
+   ],
+   "heroes": [],
+   "slug": "evo-mega-knight,archer-queen,evo-bats,miner,mini-pekka,goblin-gang,the-log,zap",
+   "win": "MegaKnight",
+   "name": "MegaKnight ladder #1"
+  },
+  {
+   "cards": [
+    "MegaKnight",
+    "ArcherQueen",
+    "Bats",
+    "Prince",
+    "Assassin",
+    "GoblinGang",
+    "Arrows",
+    "Zap"
+   ],
+   "evolutions": [
+    "MegaKnight",
+    "Bats"
+   ],
+   "heroes": [],
+   "slug": "evo-mega-knight,archer-queen,evo-bats,prince,bandit,goblin-gang,arrows,zap",
+   "win": "MegaKnight",
+   "name": "MegaKnight ladder #2"
+  },
+  {
+   "cards": [
+    "MegaKnight",
+    "Knight",
+    "Firecracker",
+    "HogRider",
+    "ElectroWizard",
+    "Skeletons",
+    "Tesla",
+    "Arrows"
+   ],
+   "evolutions": [
+    "MegaKnight",
+    "Firecracker"
+   ],
+   "heroes": [
+    "Knight"
+   ],
+   "slug": "evo-mega-knight,hero-knight,evo-firecracker,hog-rider,electro-wizard,skeletons,tesla,arrows",
+   "win": "MegaKnight",
+   "name": "MegaKnight ladder #3"
+  },
+  {
+   "cards": [
+    "MegaKnight",
+    "MiniPekka",
+    "RageBarbarian",
+    "Balloon",
+    "Witch",
+    "InfernoDragon",
+    "BlowdartGoblin",
+    "Freeze"
+   ],
+   "evolutions": [
+    "MegaKnight",
+    "RageBarbarian"
+   ],
+   "heroes": [
+    "MiniPekka"
+   ],
+   "slug": "evo-mega-knight,hero-mini-pekka,evo-lumberjack,balloon,witch,inferno-dragon,dart-goblin,freeze",
+   "win": "MegaKnight",
+   "name": "MegaKnight ladder #4"
+  },
+  {
+   "cards": [
+    "MegaKnight",
+    "Valkyrie",
+    "BlowdartGoblin",
+    "GoblinBarrel",
+    "GoblinGang",
+    "Mirror",
+    "Log",
+    "Zap"
+   ],
+   "evolutions": [
+    "MegaKnight",
+    "BlowdartGoblin"
+   ],
+   "heroes": [
+    "Valkyrie"
+   ],
+   "slug": "evo-mega-knight,hero-valkyrie,evo-dart-goblin,goblin-barrel,goblin-gang,mirror,the-log,zap",
+   "win": "MegaKnight",
+   "name": "MegaKnight ladder #5"
+  },
+  {
+   "cards": [
+    "MegaKnight",
+    "Wizard",
+    "InfernoDragon",
+    "HogRider",
+    "Bats",
+    "SkeletonArmy",
+    "Rage",
+    "Zap"
+   ],
+   "evolutions": [
+    "MegaKnight",
+    "InfernoDragon"
+   ],
+   "heroes": [
+    "Wizard"
+   ],
+   "slug": "evo-mega-knight,hero-wizard,evo-inferno-dragon,hog-rider,bats,skeleton-army,rage,zap",
+   "win": "MegaKnight",
+   "name": "MegaKnight ladder #6"
+  },
+  {
+   "cards": [
+    "MinionHorde",
+    "MiniPekka",
+    "Zap",
+    "Giant",
+    "ZapMachine",
+    "Bats",
+    "Mirror",
+    "Arrows"
+   ],
+   "evolutions": [
+    "MinionHorde",
+    "Zap"
+   ],
+   "heroes": [
+    "MiniPekka"
+   ],
+   "slug": "evo-minion-horde,hero-mini-pekka,evo-zap,giant,sparky,bats,mirror,arrows",
+   "win": "Giant",
+   "name": "Giant ladder #3"
+  },
+  {
+   "cards": [
+    "Mortar",
+    "Musketeer",
+    "SkeletonKing",
+    "SkeletonBalloon",
+    "Berserker",
+    "GoblinGang",
+    "Lightning",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "Mortar"
+   ],
+   "heroes": [
+    "Musketeer"
+   ],
+   "slug": "evo-mortar,hero-musketeer,skeleton-king,skeleton-barrel,berserker,goblin-gang,lightning,barbarian-barrel",
+   "win": "Mortar",
+   "name": "Mortar ladder #1"
+  },
+  {
+   "cards": [
+    "Musketeer",
+    "Balloon",
+    "Valkyrie",
+    "Miner",
+    "IceGolemite",
+    "IceSpirits",
+    "Cannon",
+    "Zap"
+   ],
+   "evolutions": [
+    "Musketeer"
+   ],
+   "heroes": [
+    "Balloon",
+    "Valkyrie"
+   ],
+   "slug": "evo-musketeer,hero-balloon,hero-valkyrie,miner,ice-golem,ice-spirit,cannon,zap",
+   "win": "Balloon",
+   "name": "Balloon ladder #6"
+  },
+  {
+   "cards": [
+    "Musketeer",
+    "Knight",
+    "Tesla",
+    "Xbow",
+    "Skeletons",
+    "ElectroSpirit",
+    "Fireball",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "Musketeer",
+    "Tesla"
+   ],
+   "heroes": [
+    "Knight"
+   ],
+   "slug": "evo-musketeer,hero-knight,evo-tesla,x-bow,skeletons,electro-spirit,fireball,barbarian-barrel",
+   "win": "Xbow",
+   "name": "Xbow ladder #2"
+  },
+  {
+   "cards": [
+    "Pekka",
+    "Balloon",
+    "ElectroDragon",
+    "RageBarbarian",
+    "IceWizard",
+    "Freeze",
+    "Tornado",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "Pekka",
+    "ElectroDragon"
+   ],
+   "heroes": [],
+   "slug": "evo-pekka,balloon,evo-electro-dragon,lumberjack,ice-wizard,freeze,tornado,barbarian-barrel",
+   "win": "Pekka",
+   "name": "Pekka ladder #1"
+  },
+  {
+   "cards": [
+    "Ghost",
+    "Giant",
+    "FirespiritHut",
+    "ElectroWizard",
+    "DarkWitch",
+    "SkeletonWarriors",
+    "Lightning",
+    "Arrows"
+   ],
+   "evolutions": [
+    "Ghost",
+    "FirespiritHut"
+   ],
+   "heroes": [
+    "Giant"
+   ],
+   "slug": "evo-royal-ghost,hero-giant,evo-furnace,electro-wizard,night-witch,guards,lightning,arrows",
+   "win": "Giant",
+   "name": "Giant ladder #4"
+  },
+  {
+   "cards": [
+    "RoyalHogs",
+    "Musketeer",
+    "MegaKnight",
+    "Skeletons",
+    "IceSpirits",
+    "Cannon",
+    "Fireball",
+    "Log"
+   ],
+   "evolutions": [
+    "RoyalHogs",
+    "MegaKnight"
+   ],
+   "heroes": [
+    "Musketeer"
+   ],
+   "slug": "evo-royal-hogs,hero-musketeer,evo-mega-knight,skeletons,ice-spirit,cannon,fireball,the-log",
+   "win": "RoyalHogs",
+   "name": "RoyalHogs ladder #1"
+  },
+  {
+   "cards": [
+    "RoyalHogs",
+    "Valkyrie",
+    "GiantSkeleton",
+    "Fisherman",
+    "WitchMother",
+    "MiniSparkys",
+    "DartBarrell",
+    "Arrows"
+   ],
+   "evolutions": [
+    "RoyalHogs"
+   ],
+   "heroes": [
+    "Valkyrie"
+   ],
+   "slug": "evo-royal-hogs,hero-valkyrie,giant-skeleton,fisherman,mother-witch,zappies,flying-machine,arrows",
+   "win": "RoyalHogs",
+   "name": "RoyalHogs ladder #2"
+  },
+  {
+   "cards": [
+    "RoyalHogs",
+    "Valkyrie",
+    "EliteArcher",
+    "GiantSkeleton",
+    "MiniSparkys",
+    "GoblinHut",
+    "Fireball",
+    "Log"
+   ],
+   "evolutions": [
+    "RoyalHogs"
+   ],
+   "heroes": [
+    "Valkyrie",
+    "EliteArcher"
+   ],
+   "slug": "evo-royal-hogs,hero-valkyrie,hero-magic-archer,giant-skeleton,zappies,goblin-hut,fireball,the-log",
+   "win": "RoyalHogs",
+   "name": "RoyalHogs ladder #3"
+  },
+  {
+   "cards": [
+    "RoyalRecruits",
+    "ArcherQueen",
+    "GoblinBarrel",
+    "MovingCannon",
+    "BlowdartGoblin",
+    "GoblinGang",
+    "Cannon",
+    "Arrows"
+   ],
+   "evolutions": [
+    "RoyalRecruits"
+   ],
+   "heroes": [],
+   "slug": "evo-royal-recruits,archer-queen,goblin-barrel,cannon-cart,dart-goblin,goblin-gang,cannon,arrows",
+   "win": "ArcherQueen",
+   "name": "ArcherQueen ladder #2"
+  },
+  {
+   "cards": [
+    "RoyalRecruits",
+    "BarbLog",
+    "Archer",
+    "RoyalHogs",
+    "DartBarrell",
+    "ElectroSpirit",
+    "GoblinCage",
+    "Arrows"
+   ],
+   "evolutions": [
+    "RoyalRecruits",
+    "Archer"
+   ],
+   "heroes": [
+    "BarbLog"
+   ],
+   "slug": "evo-royal-recruits,hero-barbarian-barrel,evo-archers,royal-hogs,flying-machine,electro-spirit,goblin-cage,arrows",
+   "win": "RoyalHogs",
+   "name": "RoyalHogs ladder #4"
+  },
+  {
+   "cards": [
+    "RoyalRecruits",
+    "BarbLog",
+    "RoyalHogs",
+    "MiniSparkys",
+    "DartBarrell",
+    "ElectroSpirit",
+    "GoblinCage",
+    "Fireball"
+   ],
+   "evolutions": [
+    "RoyalRecruits"
+   ],
+   "heroes": [
+    "BarbLog"
+   ],
+   "slug": "evo-royal-recruits,hero-barbarian-barrel,royal-hogs,zappies,flying-machine,electro-spirit,goblin-cage,fireball",
+   "win": "RoyalHogs",
+   "name": "RoyalHogs ladder #5"
+  },
+  {
+   "cards": [
+    "RoyalRecruits",
+    "SkeletonBalloon",
+    "Firecracker",
+    "MovingCannon",
+    "BlowdartGoblin",
+    "GoblinGang",
+    "Fireball",
+    "Arrows"
+   ],
+   "evolutions": [
+    "RoyalRecruits",
+    "Firecracker"
+   ],
+   "heroes": [],
+   "slug": "evo-royal-recruits,skeleton-barrel,evo-firecracker,cannon-cart,dart-goblin,goblin-gang,fireball,arrows",
+   "win": "RoyalRecruits",
+   "name": "RoyalRecruits ladder #1"
+  },
+  {
+   "cards": [
+    "SkeletonBalloon",
+    "ArcherQueen",
+    "MegaKnight",
+    "Prince",
+    "GoblinGang",
+    "Tesla",
+    "Arrows",
+    "Zap"
+   ],
+   "evolutions": [
+    "SkeletonBalloon",
+    "MegaKnight"
+   ],
+   "heroes": [],
+   "slug": "evo-skeleton-barrel,archer-queen,evo-mega-knight,prince,goblin-gang,tesla,arrows,zap",
+   "win": "ArcherQueen",
+   "name": "ArcherQueen ladder #3"
+  },
+  {
+   "cards": [
+    "SkeletonBalloon",
+    "Berserker",
+    "Mortar",
+    "MovingCannon",
+    "MiniSparkys",
+    "GoblinGang",
+    "Fireball",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "SkeletonBalloon",
+    "Mortar"
+   ],
+   "heroes": [
+    "Berserker"
+   ],
+   "slug": "evo-skeleton-barrel,hero-berserker,evo-mortar,cannon-cart,zappies,goblin-gang,fireball,barbarian-barrel",
+   "win": "Mortar",
+   "name": "Mortar ladder #2"
+  },
+  {
+   "cards": [
+    "SkeletonBalloon",
+    "Bowler",
+    "Mortar",
+    "MovingCannon",
+    "Rascals",
+    "Minions",
+    "Fireball",
+    "Log"
+   ],
+   "evolutions": [
+    "SkeletonBalloon",
+    "Mortar"
+   ],
+   "heroes": [
+    "Bowler"
+   ],
+   "slug": "evo-skeleton-barrel,hero-bowler,evo-mortar,cannon-cart,rascals,minions,fireball,the-log",
+   "win": "Bowler",
+   "name": "Bowler ladder #3"
+  },
+  {
+   "cards": [
+    "SkeletonBalloon",
+    "ElectroWizard",
+    "Wizard",
+    "MegaKnight",
+    "MiniPekka",
+    "Bats",
+    "GoblinGang",
+    "Arrows"
+   ],
+   "evolutions": [
+    "SkeletonBalloon",
+    "Wizard"
+   ],
+   "heroes": [
+    "ElectroWizard"
+   ],
+   "slug": "evo-skeleton-barrel,hero-electro-wizard,evo-wizard,mega-knight,mini-pekka,bats,goblin-gang,arrows",
+   "win": "MegaKnight",
+   "name": "MegaKnight ladder #7"
+  },
+  {
+   "cards": [
+    "SkeletonBalloon",
+    "Musketeer",
+    "MegaKnight",
+    "Balloon",
+    "ElectroWizard",
+    "Bats",
+    "SkeletonArmy",
+    "Arrows"
+   ],
+   "evolutions": [
+    "SkeletonBalloon",
+    "MegaKnight"
+   ],
+   "heroes": [
+    "Musketeer"
+   ],
+   "slug": "evo-skeleton-barrel,hero-musketeer,evo-mega-knight,balloon,electro-wizard,bats,skeleton-army,arrows",
+   "win": "MegaKnight",
+   "name": "MegaKnight ladder #8"
+  },
+  {
+   "cards": [
+    "SkeletonBalloon",
+    "SkeletonKing",
+    "Mortar",
+    "MovingCannon",
+    "BlowdartGoblin",
+    "SkeletonArmy",
+    "Fireball",
+    "Arrows"
+   ],
+   "evolutions": [
+    "SkeletonBalloon",
+    "Mortar"
+   ],
+   "heroes": [],
+   "slug": "evo-skeleton-barrel,skeleton-king,evo-mortar,cannon-cart,dart-goblin,skeleton-army,fireball,arrows",
+   "win": "SkeletonKing",
+   "name": "SkeletonKing ladder #2"
+  },
+  {
+   "cards": [
+    "SkeletonBalloon",
+    "SkeletonKing",
+    "Mortar",
+    "MovingCannon",
+    "IceWizard",
+    "GoblinGang",
+    "Fireball",
+    "BarbLog"
+   ],
+   "evolutions": [
+    "SkeletonBalloon",
+    "Mortar"
+   ],
+   "heroes": [],
+   "slug": "evo-skeleton-barrel,skeleton-king,evo-mortar,cannon-cart,ice-wizard,goblin-gang,fireball,barbarian-barrel",
+   "win": "SkeletonKing",
+   "name": "SkeletonKing ladder #3"
+  },
+  {
+   "cards": [
+    "SkeletonBalloon",
+    "SkeletonKing",
+    "Mortar",
+    "IceWizard",
+    "Minions",
+    "GoblinGang",
+    "Lightning",
+    "Arrows"
+   ],
+   "evolutions": [
+    "SkeletonBalloon",
+    "Mortar"
+   ],
+   "heroes": [],
+   "slug": "evo-skeleton-barrel,skeleton-king,evo-mortar,ice-wizard,minions,goblin-gang,lightning,arrows",
+   "win": "SkeletonKing",
+   "name": "SkeletonKing ladder #4"
+  },
+  {
+   "cards": [
+    "SkeletonBalloon",
+    "SkeletonKing",
+    "SkeletonArmy",
+    "Princess",
+    "BlowdartGoblin",
+    "IceSpirits",
+    "Cannon",
+    "Log"
+   ],
+   "evolutions": [
+    "SkeletonBalloon",
+    "SkeletonArmy"
+   ],
+   "heroes": [],
+   "slug": "evo-skeleton-barrel,skeleton-king,evo-skeleton-army,princess,dart-goblin,ice-spirit,cannon,the-log",
+   "win": "SkeletonKing",
+   "name": "SkeletonKing ladder #5"
+  },
+  {
+   "cards": [
+    "SkeletonBalloon",
+    "Wallbreakers",
+    "RoyalRecruits",
+    "Firecracker",
+    "BlowdartGoblin",
+    "GoblinGang",
+    "BombTower",
+    "Arrows"
+   ],
+   "evolutions": [
+    "SkeletonBalloon",
+    "RoyalRecruits"
+   ],
+   "heroes": [],
+   "slug": "evo-skeleton-barrel,wall-breakers,evo-royal-recruits,firecracker,dart-goblin,goblin-gang,bomb-tower,arrows",
+   "win": "Wallbreakers",
+   "name": "Wallbreakers ladder #1"
+  },
+  {
+   "cards": [
+    "Skeletons",
+    "Knight",
+    "Musketeer",
+    "Xbow",
+    "FireSpirits",
+    "ElectroSpirit",
+    "Elixir Collector",
+    "Log"
+   ],
+   "evolutions": [
+    "Skeletons"
+   ],
+   "heroes": [
+    "Knight",
+    "Musketeer"
+   ],
+   "slug": "evo-skeletons,hero-knight,hero-musketeer,x-bow,fire-spirit,electro-spirit,elixir-collector,the-log",
+   "win": "Xbow",
+   "name": "Xbow ladder #3"
+  },
+  {
+   "cards": [
+    "Skeletons",
+    "MiniPekka",
+    "ArcherQueen",
+    "Xbow",
+    "FireSpirits",
+    "ElectroSpirit",
+    "Elixir Collector",
+    "Log"
+   ],
+   "evolutions": [
+    "Skeletons"
+   ],
+   "heroes": [
+    "MiniPekka"
+   ],
+   "slug": "evo-skeletons,hero-mini-pekka,archer-queen,x-bow,fire-spirit,electro-spirit,elixir-collector,the-log",
+   "win": "ArcherQueen",
+   "name": "ArcherQueen ladder #4"
+  },
+  {
+   "cards": [
+    "Skeletons",
+    "HogRider",
+    "Cannon",
+    "IceGolemite",
+    "Musketeer",
+    "IceSpirits",
+    "Fireball",
+    "Log"
+   ],
+   "evolutions": [
+    "Skeletons",
+    "Cannon"
+   ],
+   "heroes": [],
+   "slug": "evo-skeletons,hog-rider,evo-cannon,ice-golem,musketeer,ice-spirit,fireball,the-log",
+   "win": "HogRider",
+   "name": "HogRider ladder #2"
+  },
+  {
+   "cards": [
+    "Tesla",
+    "Knight",
+    "Snowball",
+    "GoblinDrill",
+    "GoblinDemolisher",
+    "Goblins",
+    "ElectroSpirit",
+    "Poison"
+   ],
+   "evolutions": [
+    "Tesla",
+    "Snowball"
+   ],
+   "heroes": [
+    "Knight"
+   ],
+   "slug": "evo-tesla,hero-knight,evo-giant-snowball,goblin-drill,goblin-demolisher,goblins,electro-spirit,poison",
+   "win": "GoblinDrill",
+   "name": "GoblinDrill ladder #5"
+  },
+  {
+   "cards": [
+    "Tesla",
+    "Knight",
+    "Wizard",
+    "Xbow",
+    "Skeletons",
+    "Rocket",
+    "Tornado",
+    "Log"
+   ],
+   "evolutions": [
+    "Tesla"
+   ],
+   "heroes": [
+    "Knight",
+    "Wizard"
+   ],
+   "slug": "evo-tesla,hero-knight,hero-wizard,x-bow,skeletons,rocket,tornado,the-log",
+   "win": "Xbow",
+   "name": "Xbow ladder #4"
+  },
+  {
+   "cards": [
+    "Valkyrie",
+    "BarbLog",
+    "GoblinCage",
+    "Graveyard",
+    "IceWizard",
+    "BabyDragon",
+    "Poison",
+    "Tornado"
+   ],
+   "evolutions": [
+    "Valkyrie",
+    "GoblinCage"
+   ],
+   "heroes": [
+    "BarbLog"
+   ],
+   "slug": "evo-valkyrie,hero-barbarian-barrel,evo-goblin-cage,graveyard,ice-wizard,baby-dragon,poison,tornado",
+   "win": "Graveyard",
+   "name": "Graveyard ladder #5"
+  },
+  {
+   "cards": [
+    "Wallbreakers",
+    "ArcherQueen",
+    "SkeletonArmy",
+    "SuspiciousBush",
+    "MiniPekka",
+    "Assassin",
+    "Princess",
+    "GoblinGang"
+   ],
+   "evolutions": [
+    "Wallbreakers",
+    "SkeletonArmy"
+   ],
+   "heroes": [],
+   "slug": "evo-wall-breakers,archer-queen,evo-skeleton-army,suspicious-bush,mini-pekka,bandit,princess,goblin-gang",
+   "win": "Wallbreakers",
+   "name": "Wallbreakers ladder #2"
+  },
+  {
+   "cards": [
+    "Wallbreakers",
+    "SkeletonKing",
+    "SkeletonArmy",
+    "GoblinDrill",
+    "BlowdartGoblin",
+    "InfernoTower",
+    "Fireball",
+    "Log"
+   ],
+   "evolutions": [
+    "Wallbreakers",
+    "SkeletonArmy"
+   ],
+   "heroes": [],
+   "slug": "evo-wall-breakers,skeleton-king,evo-skeleton-army,goblin-drill,dart-goblin,inferno-tower,fireball,the-log",
+   "win": "Wallbreakers",
+   "name": "Wallbreakers ladder #3"
+  },
+  {
+   "cards": [
+    "Witch",
+    "Giant",
+    "InfernoDragon",
+    "Graveyard",
+    "Knight",
+    "Bowler",
+    "Arrows",
+    "Snowball"
+   ],
+   "evolutions": [
+    "Witch",
+    "InfernoDragon"
+   ],
+   "heroes": [
+    "Giant"
+   ],
+   "slug": "evo-witch,hero-giant,evo-inferno-dragon,graveyard,knight,bowler,arrows,giant-snowball",
+   "win": "Giant",
+   "name": "Giant ladder #5"
+  },
+  {
+   "cards": [
+    "Witch",
+    "Giant",
+    "DarkPrince",
+    "Prince",
+    "Bats",
+    "Skeletons",
+    "Lightning",
+    "Zap"
+   ],
+   "evolutions": [
+    "Witch"
+   ],
+   "heroes": [
+    "Giant",
+    "DarkPrince"
+   ],
+   "slug": "evo-witch,hero-giant,hero-dark-prince,prince,bats,skeletons,lightning,zap",
+   "win": "Giant",
+   "name": "Giant ladder #6"
+  },
+  {
+   "cards": [
+    "Witch",
+    "Giant",
+    "Knight",
+    "Graveyard",
+    "ZapMachine",
+    "Archer",
+    "Tombstone",
+    "Arrows"
+   ],
+   "evolutions": [
+    "Witch"
+   ],
+   "heroes": [
+    "Giant",
+    "Knight"
+   ],
+   "slug": "evo-witch,hero-giant,hero-knight,graveyard,sparky,archers,tombstone,arrows",
+   "win": "Giant",
+   "name": "Giant ladder #7"
+  },
+  {
+   "cards": [
+    "Witch",
+    "Giant",
+    "MiniPekka",
+    "DarkPrince",
+    "Skeletons",
+    "Elixir Collector",
+    "Rage",
+    "Zap"
+   ],
+   "evolutions": [
+    "Witch"
+   ],
+   "heroes": [
+    "Giant",
+    "MiniPekka"
+   ],
+   "slug": "evo-witch,hero-giant,hero-mini-pekka,dark-prince,skeletons,elixir-collector,rage,zap",
+   "win": "Giant",
+   "name": "Giant ladder #8"
+  },
+  {
+   "cards": [
+    "Witch",
+    "Wizard",
+    "BossBandit",
+    "MegaKnight",
+    "AngryBarbarians",
+    "ZapMachine",
+    "Mirror",
+    "Zap"
+   ],
+   "evolutions": [
+    "Witch"
+   ],
+   "heroes": [
+    "Wizard"
+   ],
+   "slug": "evo-witch,hero-wizard,boss-bandit,mega-knight,elite-barbarians,sparky,mirror,zap",
+   "win": "MegaKnight",
+   "name": "MegaKnight ladder #9"
+  },
+  {
+   "cards": [
+    "Wizard",
+    "GoldenKnight",
+    "Musketeer",
+    "AngryBarbarians",
+    "RageBarbarian",
+    "Rage",
+    "Mirror",
+    "Lightning"
+   ],
+   "evolutions": [
+    "Wizard",
+    "Musketeer"
+   ],
+   "heroes": [],
+   "slug": "evo-wizard,golden-knight,evo-musketeer,elite-barbarians,lumberjack,rage,mirror,lightning",
+   "win": "RageBarbarian",
+   "name": "RageBarbarian ladder #1"
+  },
+  {
+   "cards": [
+    "Wizard",
+    "Balloon",
+    "SkeletonArmy",
+    "Graveyard",
+    "RageBarbarian",
+    "Bowler",
+    "Log",
+    "Zap"
+   ],
+   "evolutions": [
+    "Wizard",
+    "SkeletonArmy"
+   ],
+   "heroes": [
+    "Balloon"
+   ],
+   "slug": "evo-wizard,hero-balloon,evo-skeleton-army,graveyard,lumberjack,bowler,the-log,zap",
+   "win": "Balloon",
+   "name": "Balloon ladder #7"
+  },
+  {
+   "cards": [
+    "GoblinGiant",
+    "AngryBarbarians",
+    "ZapMachine",
+    "DarkPrince",
+    "ElectroWizard",
+    "Heal",
+    "Rage",
+    "Zap"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "goblin-giant,elite-barbarians,sparky,dark-prince,electro-wizard,heal-spirit,rage,zap",
+   "win": "GoblinGiant",
+   "name": "GoblinGiant ladder #1"
+  },
+  {
+   "cards": [
+    "Golem",
+    "AngryBarbarians",
+    "Prince",
+    "Wizard",
+    "BabyDragon",
+    "Elixir Collector",
+    "Tornado",
+    "Zap"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "golem,elite-barbarians,prince,wizard,baby-dragon,elixir-collector,tornado,zap",
+   "win": "Golem",
+   "name": "Golem ladder #1"
+  },
+  {
+   "cards": [
+    "Graveyard",
+    "Giant",
+    "Bowler",
+    "Musketeer",
+    "DarkWitch",
+    "SkeletonWarriors",
+    "Arrows",
+    "Snowball"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "graveyard,giant,bowler,musketeer,night-witch,guards,arrows,giant-snowball",
+   "win": "Graveyard",
+   "name": "Graveyard ladder #6"
+  },
+  {
+   "cards": [
+    "Graveyard",
+    "Giant",
+    "ZapMachine",
+    "Wizard",
+    "IceWizard",
+    "InfernoTower",
+    "Log",
+    "Zap"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "graveyard,giant,sparky,wizard,ice-wizard,inferno-tower,the-log,zap",
+   "win": "Graveyard",
+   "name": "Graveyard ladder #7"
+  },
+  {
+   "cards": [
+    "Graveyard",
+    "Valkyrie",
+    "IceWizard",
+    "BabyDragon",
+    "Tombstone",
+    "Poison",
+    "Tornado",
+    "BarbLog"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "graveyard,valkyrie,ice-wizard,baby-dragon,tombstone,poison,tornado,barbarian-barrel",
+   "win": "Graveyard",
+   "name": "Graveyard ladder #8"
+  },
+  {
+   "cards": [
+    "HogRider",
+    "FirespiritHut",
+    "SkeletonWarriors",
+    "GoblinGang",
+    "InfernoTower",
+    "Rocket",
+    "Lightning",
+    "Arrows"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "hog-rider,furnace,guards,goblin-gang,inferno-tower,rocket,lightning,arrows",
+   "win": "HogRider",
+   "name": "HogRider ladder #3"
+  },
+  {
+   "cards": [
+    "HogRider",
+    "Miner",
+    "GiantSkeleton",
+    "AngryBarbarians",
+    "AxeMan",
+    "Minions",
+    "Goblins",
+    "Tornado"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "hog-rider,miner,giant-skeleton,elite-barbarians,executioner,minions,goblins,tornado",
+   "win": "HogRider",
+   "name": "HogRider ladder #4"
+  },
+  {
+   "cards": [
+    "LavaHound",
+    "RageBarbarian",
+    "BabyDragon",
+    "Bats",
+    "DartBarrell",
+    "SkeletonArmy",
+    "Clone",
+    "Fireball"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "lava-hound,lumberjack,baby-dragon,bats,flying-machine,skeleton-army,clone,fireball",
+   "win": "LavaHound",
+   "name": "LavaHound ladder #2"
+  },
+  {
+   "cards": [
+    "MegaKnight",
+    "MovingCannon",
+    "WitchMother",
+    "FirespiritHut",
+    "DartBarrell",
+    "GoblinHut",
+    "Fireball",
+    "BarbLog"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "mega-knight,cannon-cart,mother-witch,furnace,flying-machine,goblin-hut,fireball,barbarian-barrel",
+   "win": "MegaKnight",
+   "name": "MegaKnight ladder #10"
+  },
+  {
+   "cards": [
+    "RoyalHogs",
+    "ArcherQueen",
+    "Skeletons",
+    "FireSpirits",
+    "Cannon",
+    "Earthquake",
+    "RoyalDelivery",
+    "Log"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "royal-hogs,archer-queen,skeletons,fire-spirit,cannon,earthquake,royal-delivery,the-log",
+   "win": "RoyalHogs",
+   "name": "RoyalHogs ladder #6"
+  },
+  {
+   "cards": [
+    "ThreeMusketeers",
+    "GiantSkeleton",
+    "IceGolemite",
+    "Minions",
+    "Heal",
+    "Elixir Collector",
+    "Log",
+    "Zap"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "three-musketeers,giant-skeleton,ice-golem,minions,heal-spirit,elixir-collector,the-log,zap",
+   "win": "ThreeMusketeers",
+   "name": "ThreeMusketeers ladder #1"
+  },
+  {
+   "cards": [
+    "Xbow",
+    "ArcherQueen",
+    "Knight",
+    "Skeletons",
+    "IceSpirits",
+    "Tesla",
+    "Fireball",
+    "Log"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "x-bow,archer-queen,knight,skeletons,ice-spirit,tesla,fireball,the-log",
+   "win": "Xbow",
+   "name": "Xbow ladder #5"
+  },
+  {
+   "cards": [
+    "Xbow",
+    "Valkyrie",
+    "IceWizard",
+    "Skeletons",
+    "Tesla",
+    "Rocket",
+    "Tornado",
+    "Log"
+   ],
+   "evolutions": [],
+   "heroes": [],
+   "slug": "x-bow,valkyrie,ice-wizard,skeletons,tesla,rocket,tornado,the-log",
+   "win": "Xbow",
+   "name": "Xbow ladder #6"
+  }
+ ]
+}

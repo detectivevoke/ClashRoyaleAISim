@@ -1,0 +1,308 @@
+[VARIABLE.giant_evo_attack_amount]
+[VARIABLE.giant_evo_started_rage]
+[VARIABLE.giant_rage_offset]
+DefaultValue = -2500
+[VARIABLE.giant_evo_current_attack_sequence]
+[EXT.Giant_EV1]
+Base = "CHARACTER.Giant"
+ClonedVersion = "Giant"
+OnStartingAction = "giant_hero_on_starting_actions"
+OnHitTargetAction = "giant_evo_register_hit"
+PrefabAsset = "sc3d/characters/evolution/evo_giant/evo_prefab_giant_battle"
+SpawnEffect = "vfx_giant_evo_deploy"
+DamageEffect = "vfx_giant_evo_punch_hit"
+AttackStartEffect = ""
+DeathEffect = "Death_card_evolution_M"
+DeployBaseAnimExportName = ""
+StopMovementAfterMS = 0
+WaitMS = 0
+AttackSequenceMode = "None"
+AttackSequence = [0, 1, 2, 3]
+    TryToFinishAttackAnimation=true
+    StatsTags.Damage = "damage"
+	StatsTags.Hitpoints = "hitpoints"
+	StatsTags.Speed = "speed"
+	StatsTags.HitSpeed = "hit_speed"
+	StatsTags.Targets = "targets"
+	StatsTags.Range = "range"
+OnStartingClientActions = ["Healthbar_High_2_Segments"]
+HideHealthbar = true
+[ACTION.giant_hero_on_starting_actions]
+ClassType = "ActionGroup"
+SubActions = ["giant_evo_on_on_health", "giant_evo_register_attack_sequence"]
+	[ACTION.giant_evo_register_attack_sequence]
+	ClassType = "ActionInterval"
+	Interval = 50
+	ActionToExecute = "giant_evo_select_attack"
+[[EXT.Giant_EV1.AttackSequenceList]]
+[[EXT.Giant_EV1.AttackSequenceList]]
+[[EXT.Giant_EV1.AttackSequenceList]]
+[[EXT.Giant_EV1.AttackSequenceList]]
+	DamageEffect = "vfx_giant_evo_rage_explosion"
+	CustomOnKillDeathEffectOverride = ""
+[ACTION.giant_evo_set_attack_normal]
+ClassType = "ActionGroup"
+SubActions = ["giant_evo_set_current_attack_index_var_0", "giant_evo_set_attack_index_0"]
+ExecuteIfTrue = "giant_evo_current_attack_sequence != 0"
+	[ACTION.giant_evo_set_current_attack_index_var_0]
+	ClassType = "ActionSetVariable"
+	Variable = "giant_evo_current_attack_sequence"
+	Value = "0"
+	[ACTION.giant_evo_set_attack_index_0]
+	ClassType = "ActionSetAttackSequenceIndex"
+	AttackIndex = 0
+[ACTION.giant_evo_set_attack_rage_right_punch]
+ClassType = "ActionGroup"
+SubActions = ["giant_evo_set_current_attack_index_var_1", "giant_evo_set_attack_index_1"]
+ExecuteIfTrue = "giant_evo_current_attack_sequence != 1"
+	[ACTION.giant_evo_set_current_attack_index_var_1]
+	ClassType = "ActionSetVariable"
+	Variable = "giant_evo_current_attack_sequence"
+	Value = "1"
+	[ACTION.giant_evo_set_attack_index_1]
+	ClassType = "ActionSetAttackSequenceIndex"
+	AttackIndex = 1
+[ACTION.giant_evo_set_attack_rage_left_punch]
+ClassType = "ActionGroup"
+SubActions = ["giant_evo_set_current_attack_index_var_2", "giant_evo_set_attack_index_2"]
+ExecuteIfTrue = "giant_evo_current_attack_sequence != 2"
+	[ACTION.giant_evo_set_current_attack_index_var_2]
+	ClassType = "ActionSetVariable"
+	Variable = "giant_evo_current_attack_sequence"
+	Value = "2"
+	[ACTION.giant_evo_set_attack_index_2]
+	ClassType = "ActionSetAttackSequenceIndex"
+	AttackIndex = 2
+[ACTION.giant_evo_set_attack_kill]
+ClassType = "ActionGroup"
+SubActions = ["giant_evo_set_current_attack_index_var_3", "giant_evo_set_attack_index_3"]
+ExecuteIfTrue = "giant_evo_current_attack_sequence != 3"
+	[ACTION.giant_evo_set_current_attack_index_var_3]
+	ClassType = "ActionSetVariable"
+	Variable = "giant_evo_current_attack_sequence"
+	Value = "3"
+	[ACTION.giant_evo_set_attack_index_3]
+	ClassType = "ActionSetAttackSequenceIndex"
+	AttackIndex = 3
+[ACTION.giant_evo_select_attack]
+ClassType = "ActionSelect"
+PerActionConditions = [
+	"is_enough_to_kill_target(damage) && target_hp > 0",
+	"giant_evo_started_rage <= 0", 
+	"attack_count % 2 == 0",
+	]
+SubActions = [
+	"giant_evo_set_attack_kill",
+	"giant_evo_set_attack_normal",
+	"giant_evo_set_attack_rage_right_punch",
+	"giant_evo_set_attack_rage_left_punch"
+	]
+	[ACTION.giant_evo_register_hit]
+	ClassType = "ActionSetVariable"
+	Variable = "giant_evo_attack_amount"
+	Value = "giant_evo_attack_amount + 1"
+	ExecuteIfTrue = "giant_evo_started_rage > 0"
+[ACTION.giant_evo_on_on_health]
+ClassType = "ActionRunActionAtHealth"
+HealthPercentages = [50]
+Actions = ["giant_evo_actions_at_health"]
+StatsTags.LowestHPPercent = "activation"
+	[ACTION.giant_evo_actions_at_health]
+	ClassType	= "ActionGroup"
+SubActions	= ["Giant_EV1_Play_Aura_On_Character", "giant_evo_register_started_rage", "giant_evo_start_interval", "Giant_EV1_Play_Ability_Activated_Sfx", "Giant_EV1_Play_Rage_Buff_Sfx"]
+	ContextMode = "Create"
+	
+		[ACTION.Giant_EV1_Play_Aura_On_Character]
+		ClassType = "ActionPlayEffect"
+		PrefabAsset = "sc3d/characters/evolution/evo_giant/effect/prefabs/ingame/vfx_giant_evo_buff_aura"
+		EffectFlags = "ParticlesFollowParent, FollowParent, Looping"
+[ACTION.Giant_EV1_Play_Ability_Activated_Sfx]
+		ClassType = "ActionPlayEffect"
+		Effect = "vfx_giant_evo_ability_activated_sfx"
+		EffectFlags = "FollowParent"
+[ACTION.Giant_EV1_Play_Rage_Buff_Sfx]
+		ClassType = "ActionPlayEffect"
+		Effect = "vfx_giant_evo_rage_buff_sfx"
+		EffectFlags = "FollowParent, Looping"
+		[ACTION.giant_evo_register_started_rage]
+		ClassType	= "ActionSetVariable"
+		Variable	= "giant_evo_started_rage"
+		Value		= "1"
+		[ACTION.giant_evo_start_interval]
+		ClassType		= "ActionInterval"
+		Interval		= 1500
+		ActionToExecute	= "giant_evo_choose_rage_to_spawn"
+		PauseTag		= "COMBAT_DISABLED"
+			[ACTION.giant_evo_choose_rage_to_spawn]
+			ClassType = "ActionSelect"
+			PerActionConditions = [
+				"giant_evo_attack_amount < 1",
+				"giant_evo_attack_amount < 2",
+				"giant_evo_attack_amount < 3",
+				"giant_evo_attack_amount >= 3"
+				]
+			SubActions = [
+				"giant_evo_spawn_tower_rage_1",
+				"giant_evo_spawn_tower_rage_2",
+				"giant_evo_spawn_tower_rage_3",
+				"giant_evo_spawn_tower_rage_4"
+				]
+				[ACTION.giant_evo_spawn_tower_rage_1]
+				ClassType = "ActionSpawnToLocation"
+				YPositionExpression = "y + direction_offset_y(giant_rage_offset)"
+				XPositionExpression = "x + direction_offset_x(giant_rage_offset)"
+				SpawnType = "AreaEffectType"
+				SpawnData = "GiantEvoRage1"
+				ShareContext = true
+				ActionToRunOnSpawned = "giant_evo_rage_actions"
+				[ACTION.giant_evo_spawn_tower_rage_2]
+				ClassType = "ActionSpawnToLocation"
+				YPositionExpression = "y + direction_offset_y(giant_rage_offset)"
+				XPositionExpression = "x + direction_offset_x(giant_rage_offset)"
+				SpawnType = "AreaEffectType"
+				SpawnData = "GiantEvoRage2"
+				ShareContext = true
+				ActionToRunOnSpawned = "giant_evo_rage_actions"
+				[ACTION.giant_evo_spawn_tower_rage_3]
+				ClassType = "ActionSpawnToLocation"
+				YPositionExpression = "y + direction_offset_y(giant_rage_offset)"
+				XPositionExpression = "x + direction_offset_x(giant_rage_offset)"
+				SpawnType = "AreaEffectType"
+				SpawnData = "GiantEvoRage3"
+				ShareContext = true
+				ActionToRunOnSpawned = "giant_evo_rage_actions"
+				[ACTION.giant_evo_spawn_tower_rage_4]
+				ClassType = "ActionSpawnToLocation"
+				YPositionExpression = "y + direction_offset_y(giant_rage_offset)"
+				XPositionExpression = "x + direction_offset_x(giant_rage_offset)"
+				SpawnType = "AreaEffectType"
+				SpawnData = "GiantEvoRage4"
+				ShareContext = true
+				ActionToRunOnSpawned = "giant_evo_rage_actions"
+					[ACTION.giant_evo_rage_actions]
+					ClassType = "ActionGroup"
+					SubActions = ["giant_evo_rage_register_rage_data", "giant_evo_rage_wait_to_destroy"]
+					ContextMode = "Inherit"
+						[ACTION.giant_evo_rage_register_rage_data]
+						ClassType = "ActionGroup"
+						SubActions = ["giant_evo_register_rage_radius", "giant_evo_register_rage_x", "giant_Evo_register_rage_y", "giant_evo_register_rage_globalID"]
+						ContextMode = "Inherit"
+							[ACTION.giant_evo_register_rage_radius]
+							ClassType = "ActionBlackboardSetInt"
+							Key = "Radius"
+							Value = "collision_radius()"
+							[ACTION.giant_evo_register_rage_x]
+							ClassType = "ActionBlackboardSetInt"
+							Key = "PosX"
+							Value = "x"
+							[ACTION.giant_Evo_register_rage_y]
+							ClassType = "ActionBlackboardSetInt"
+							Key = "PosY"
+							Value = "y"
+							[ACTION.giant_evo_register_rage_globalID]
+							ClassType = "ActionBlackboardSetInt"
+							Key = "GlobalID"
+							Value = "self"
+						[ACTION.giant_evo_rage_wait_to_destroy]
+						ClassType = "ActionWaitToActivate"
+						Condition = "is_contained_by_circle(as_int(#Radius), as_int(#PosX), as_int(#PosY)) > 0 && as_int(#GlobalID) != self"
+						OnActivateAction = "giant_evo_rage_destroy"
+							[ACTION.giant_evo_rage_destroy]
+							ClassType = "ActionKill"
+ActionDelay = 150
+[EXT.GiantEvoRageBase]
+Base = "AEO.Rage"
+LifeDuration = 1500
+ScaledEffect = ""
+OneShotEffect = ""
+LoopingEffect = ""
+SpawnAreaEffectObject = ""
+StatsTags.LifeDuration = "rage_duration"
+[EXT.GiantEvoRage1]
+Base = "AEO.GiantEvoRageBase"
+ScaledEffect = "vfx_giant_evo_rage_aoe_01"
+Radius = 2000
+StatsTags.Radius = "rage_radius_min"
+OnLifeTimeEndAction = "vfx_giant_evo_outro_1"
+	[ACTION.vfx_giant_evo_outro_1]
+	ClassType = "ActionPlayEffect"
+Effect = "vfx_giant_evo_rage_aoe_outro_01"
+[EXT.GiantEvoRage2]
+Base = "AEO.GiantEvoRageBase"
+ScaledEffect = "vfx_giant_evo_rage_aoe_02"
+Radius = 2500
+OnLifeTimeEndAction = "vfx_giant_evo_outro_2"
+	[ACTION.vfx_giant_evo_outro_2]
+	ClassType = "ActionPlayEffect"
+Effect = "vfx_giant_evo_rage_aoe_outro_02"
+[EXT.GiantEvoRage3]
+Base = "AEO.GiantEvoRageBase"
+ScaledEffect = "vfx_giant_evo_rage_aoe_03"
+SpawnAreaEffectObject = ""
+Radius = 3000
+OnLifeTimeEndAction = "vfx_giant_evo_outro_3"
+	[ACTION.vfx_giant_evo_outro_3]
+	ClassType = "ActionPlayEffect"
+Effect = "vfx_giant_evo_rage_aoe_outro_03"
+[EXT.GiantEvoRage4]
+Base = "AEO.GiantEvoRageBase"
+ScaledEffect = "vfx_giant_evo_rage_aoe_04"
+Radius = 3500
+StatsTags.Radius = "rage_radius_max"
+OnLifeTimeEndAction = "vfx_giant_evo_outro_4"
+	[ACTION.vfx_giant_evo_outro_4]
+	ClassType = "ActionPlayEffect"
+Effect = "vfx_giant_evo_rage_aoe_outro_04"
+[STATS.giant_evo]
+	[[STATS.giant_evo.stats]]
+		Value = "damage"
+		Unit = "INTEGER"
+		TID = "TID_SPELL_ATTRIBUTE_DAMAGE"
+		Icon = "icons_stats_dmg"
+	[[STATS.giant_evo.stats]]
+		Value = "damage"
+		Value2 = "hit_speed"
+		Unit = "DPS"
+		TID = "TID_SPELL_ATTRIBUTE_DPS"
+		Icon = "icons_stats_dmg_dps"
+	[[STATS.giant_evo.stats]]
+		Value = "hitpoints"
+		Unit = "INTEGER"
+		TID = "TID_SPELL_ATTRIBUTE_HEALTH"
+		Icon = "icons_stats_hp"
+	[[STATS.giant_evo.stats]]
+		Value = "hit_speed"
+		Unit = "TIME_PRECISE"
+		TID = "TID_SPELL_ATTRIBUTE_HIT_SPEED"
+		Icon = "icons_stats_dmg_speed"
+	[[STATS.giant_evo.stats]]
+		Value = "targets"
+		Unit = "TARGETS"
+		TID = "TID_SPELL_ATTRIBUTE_TARGET"
+		Icon = "icons_stats_target"
+	[[STATS.giant_evo.stats]]
+		Value = "speed"
+		Unit = "SPEED"
+		TID = "TID_SPELL_ATTRIBUTE_SPEED"
+		Icon = "icons_stats_speed"
+	[[STATS.giant_evo.stats]]
+		Value = "range"
+		Unit = "MELEE_RANGE"
+		TID = "TID_SPELL_ATTRIBUTE_RANGE"
+		Icon = "icons_stats_range"
+	[[STATS.giant_evo.stats]]
+		Value = "activation"
+		Unit = "PERCENT_NOSIGN"
+		TID = "TID_START_SPAWNING_AT_HEALTH"
+		Icon = "icons_stats_hp_activation"
+	[[STATS.giant_evo.stats]]
+		Value = "rage_duration"
+		Unit = "TIME"
+		TID = "TID_SPELL_ATTRIBUTE_RAGE_DURATION"
+		Icon = "icons_stats_deploy_time"
+	[[STATS.giant_evo.stats]]
+		Value = "rage_radius_min"
+		Value2 = "rage_radius_max"
+		Unit = "TILES"
+        TID = "TID_SPELL_ATTRIBUTE_RAGE_RADIUS"
+        Icon = "icons_stats_radius"

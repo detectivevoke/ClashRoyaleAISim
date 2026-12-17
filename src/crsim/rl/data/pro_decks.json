@@ -1,0 +1,1905 @@
+{
+ "source": "Most played decks in top-ladder games, 4-15 November 2026, counted by tools/pro_decks.py from the Hugging Face dataset A1A2CV3/IL_Replay_1115; plus decks that beat the 2.6 Hog deck in over 60% of 40+ meetings. vs_hog_26 = [games, wins of this deck].",
+ "decks": [
+  {
+   "cards": [
+    "Arrows",
+    "Assassin",
+    "BattleRam",
+    "ElectroWizard",
+    "FirespiritHut",
+    "GiantSkeleton",
+    "Heal",
+    "RageBarbarian"
+   ],
+   "slug": "arrows,bandit,battle-ram,electro-wizard,furnace,giant-skeleton,heal-spirit,lumberjack",
+   "games": 8092,
+   "wins": 4204,
+   "vs_hog_26": [
+    149,
+    47
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Bomber",
+    "AngryBarbarians",
+    "Golem",
+    "MiniPekka",
+    "DarkWitch",
+    "Phoenix",
+    "Zap"
+   ],
+   "slug": "arrows,bomber,elite-barbarians,golem,mini-pekka,night-witch,phoenix,zap",
+   "games": 6536,
+   "wins": 3068,
+   "vs_hog_26": [
+    95,
+    52
+   ]
+  },
+  {
+   "cards": [
+    "Cannon",
+    "BlowdartGoblin",
+    "GoblinBarrel",
+    "IceSpirits",
+    "Princess",
+    "SkeletonArmy",
+    "Valkyrie",
+    "Wallbreakers"
+   ],
+   "slug": "cannon,dart-goblin,goblin-barrel,ice-spirit,princess,skeleton-army,valkyrie,wall-breakers",
+   "games": 4932,
+   "wins": 2553,
+   "vs_hog_26": [
+    90,
+    63
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "FirespiritHut",
+    "GoblinHut",
+    "Graveyard",
+    "IceWizard",
+    "Knight",
+    "Poison",
+    "Skeletons"
+   ],
+   "slug": "barbarian-barrel,furnace,goblin-hut,graveyard,ice-wizard,knight,poison,skeletons",
+   "games": 4369,
+   "wins": 2233,
+   "vs_hog_26": [
+    75,
+    48
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Snowball",
+    "Graveyard",
+    "SkeletonWarriors",
+    "Witch",
+    "MiniSparkys"
+   ],
+   "slug": "arrows,bowler,giant,giant-snowball,graveyard,guards,witch,zappies",
+   "games": 4041,
+   "wins": 2100,
+   "vs_hog_26": [
+    92,
+    47
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "Balloon",
+    "Barbarians",
+    "Fireball",
+    "LavaHound",
+    "MegaMinion",
+    "Tombstone",
+    "Zap"
+   ],
+   "slug": "baby-dragon,balloon,barbarians,fireball,lava-hound,mega-minion,tombstone,zap",
+   "games": 3848,
+   "wins": 2041,
+   "vs_hog_26": [
+    61,
+    36
+   ]
+  },
+  {
+   "cards": [
+    "ArcherQueen",
+    "Cannon",
+    "Earthquake",
+    "IceSpirits",
+    "RoyalDelivery",
+    "RoyalHogs",
+    "Skeletons",
+    "LogProjectileRolling"
+   ],
+   "slug": "archer-queen,cannon,earthquake,ice-spirit,royal-delivery,royal-hogs,skeletons,the-log",
+   "games": 3467,
+   "wins": 1758,
+   "vs_hog_26": [
+    64,
+    53
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "MovingCannon",
+    "Fireball",
+    "GoblinGang",
+    "IceWizard",
+    "Mortar",
+    "Rascals",
+    "SkeletonBalloon"
+   ],
+   "slug": "barbarian-barrel,cannon-cart,fireball,goblin-gang,ice-wizard,mortar,rascals,skeleton-barrel",
+   "games": 3367,
+   "wins": 1773,
+   "vs_hog_26": [
+    67,
+    16
+   ]
+  },
+  {
+   "cards": [
+    "Archer",
+    "ElectroSpirit",
+    "Fireball",
+    "Knight",
+    "Skeletons",
+    "Tesla",
+    "LogProjectileRolling",
+    "Xbow"
+   ],
+   "slug": "archers,electro-spirit,fireball,knight,skeletons,tesla,the-log,x-bow",
+   "games": 2791,
+   "wins": 1418,
+   "vs_hog_26": [
+    43,
+    23
+   ]
+  },
+  {
+   "cards": [
+    "FireSpirits",
+    "Snowball",
+    "GoblinDemolisher",
+    "GoblinDrill",
+    "Knight",
+    "Poison",
+    "Skeletons",
+    "Tesla"
+   ],
+   "slug": "fire-spirit,giant-snowball,goblin-demolisher,goblin-drill,knight,poison,skeletons,tesla",
+   "games": 2681,
+   "wins": 1357,
+   "vs_hog_26": [
+    56,
+    39
+   ]
+  },
+  {
+   "cards": [
+    "Archer",
+    "BarbLog",
+    "ElectroSpirit",
+    "GoblinHut",
+    "IceWizard",
+    "Knight",
+    "Lightning",
+    "RoyalHogs"
+   ],
+   "slug": "archers,barbarian-barrel,electro-spirit,goblin-hut,ice-wizard,knight,lightning,royal-hogs",
+   "games": 2638,
+   "wins": 1316,
+   "vs_hog_26": [
+    33,
+    17
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "ElectroSpirit",
+    "Fireball",
+    "Fisherman",
+    "Hunter",
+    "Ghost",
+    "RoyalGiant",
+    "Skeletons"
+   ],
+   "slug": "barbarian-barrel,electro-spirit,fireball,fisherman,hunter,royal-ghost,royal-giant,skeletons",
+   "games": 2571,
+   "wins": 1295,
+   "vs_hog_26": [
+    44,
+    29
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "Cannon",
+    "Earthquake",
+    "ElectroSpirit",
+    "Firecracker",
+    "HogRider",
+    "MightyMiner",
+    "Skeletons"
+   ],
+   "slug": "barbarian-barrel,cannon,earthquake,electro-spirit,firecracker,hog-rider,mighty-miner,skeletons",
+   "games": 2547,
+   "wins": 1344,
+   "vs_hog_26": [
+    55,
+    23
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "Earthquake",
+    "ElectroSpirit",
+    "Firecracker",
+    "HogRider",
+    "MightyMiner",
+    "Skeletons",
+    "Tesla"
+   ],
+   "slug": "barbarian-barrel,earthquake,electro-spirit,firecracker,hog-rider,mighty-miner,skeletons,tesla",
+   "games": 2484,
+   "wins": 1245,
+   "vs_hog_26": [
+    49,
+    17
+   ]
+  },
+  {
+   "cards": [
+    "Balloon",
+    "BarbLog",
+    "BombTower",
+    "Snowball",
+    "IceGolemite",
+    "Miner",
+    "Musketeer",
+    "Skeletons"
+   ],
+   "slug": "balloon,barbarian-barrel,bomb-tower,giant-snowball,ice-golem,miner,musketeer,skeletons",
+   "games": 2440,
+   "wins": 1251,
+   "vs_hog_26": [
+    47,
+    26
+   ]
+  },
+  {
+   "cards": [
+    "Assassin",
+    "BattleRam",
+    "ElectroWizard",
+    "Fireball",
+    "FirespiritHut",
+    "Pekka",
+    "Ghost",
+    "Zap"
+   ],
+   "slug": "bandit,battle-ram,electro-wizard,fireball,furnace,pekka,royal-ghost,zap",
+   "games": 2404,
+   "wins": 1335,
+   "vs_hog_26": [
+    58,
+    20
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "Berserker",
+    "ElectroDragon",
+    "AngryBarbarians",
+    "Elixir Collector",
+    "Golem",
+    "SkeletonDragons",
+    "Tornado"
+   ],
+   "slug": "barbarian-barrel,berserker,electro-dragon,elite-barbarians,elixir-collector,golem,skeleton-dragons,tornado",
+   "games": 2378,
+   "wins": 1192,
+   "vs_hog_26": [
+    46,
+    14
+   ]
+  },
+  {
+   "cards": [
+    "BlowdartGoblin",
+    "GoblinBarrel",
+    "IceSpirits",
+    "InfernoTower",
+    "Knight",
+    "Princess",
+    "SkeletonArmy",
+    "LogProjectileRolling"
+   ],
+   "slug": "dart-goblin,goblin-barrel,ice-spirit,inferno-tower,knight,princess,skeleton-army,the-log",
+   "games": 2354,
+   "wins": 1245,
+   "vs_hog_26": [
+    40,
+    20
+   ]
+  },
+  {
+   "cards": [
+    "BlowdartGoblin",
+    "Goblins",
+    "Rascals",
+    "Rocket",
+    "Ghost",
+    "SkeletonBalloon",
+    "SuspiciousBush",
+    "LogProjectileRolling"
+   ],
+   "slug": "dart-goblin,goblins,rascals,rocket,royal-ghost,skeleton-barrel,suspicious-bush,the-log",
+   "games": 2332,
+   "wins": 1254,
+   "vs_hog_26": [
+    32,
+    8
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "BarbLog",
+    "Bowler",
+    "ElectroGiant",
+    "ElectroWizard",
+    "GoblinHut",
+    "Lightning",
+    "Tornado"
+   ],
+   "slug": "baby-dragon,barbarian-barrel,bowler,electro-giant,electro-wizard,goblin-hut,lightning,tornado",
+   "games": 2297,
+   "wins": 1166,
+   "vs_hog_26": [
+    49,
+    23
+   ]
+  },
+  {
+   "cards": [
+    "Assassin",
+    "BattleRam",
+    "ElectroWizard",
+    "Fireball",
+    "EliteArcher",
+    "Pekka",
+    "Ghost",
+    "Zap"
+   ],
+   "slug": "bandit,battle-ram,electro-wizard,fireball,magic-archer,pekka,royal-ghost,zap",
+   "games": 2144,
+   "wins": 1066,
+   "vs_hog_26": [
+    29,
+    11
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "BarbLog",
+    "Graveyard",
+    "IceWizard",
+    "Knight",
+    "Poison",
+    "Tombstone",
+    "Tornado"
+   ],
+   "slug": "baby-dragon,barbarian-barrel,graveyard,ice-wizard,knight,poison,tombstone,tornado",
+   "games": 1841,
+   "wins": 970,
+   "vs_hog_26": [
+    33,
+    24
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "MovingCannon",
+    "Fireball",
+    "GoblinGang",
+    "Goblinstein",
+    "MinionHorde",
+    "Mortar",
+    "WitchMother"
+   ],
+   "slug": "barbarian-barrel,cannon-cart,fireball,goblin-gang,goblinstein,minion-horde,mortar,mother-witch",
+   "games": 1787,
+   "wins": 939,
+   "vs_hog_26": [
+    33,
+    12
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "Bats",
+    "Cannon",
+    "Graveyard",
+    "IceWizard",
+    "Knight",
+    "Poison",
+    "Skeletons"
+   ],
+   "slug": "barbarian-barrel,bats,cannon,graveyard,ice-wizard,knight,poison,skeletons",
+   "games": 1581,
+   "wins": 749,
+   "vs_hog_26": [
+    23,
+    16
+   ]
+  },
+  {
+   "cards": [
+    "ElectroWizard",
+    "AngryBarbarians",
+    "Giant",
+    "Heal",
+    "MiniPekka",
+    "Rage",
+    "ZapMachine",
+    "Zap"
+   ],
+   "slug": "electro-wizard,elite-barbarians,giant,heal-spirit,mini-pekka,rage,sparky,zap",
+   "games": 1562,
+   "wins": 748,
+   "vs_hog_26": [
+    35,
+    15
+   ]
+  },
+  {
+   "cards": [
+    "AxeMan",
+    "Goblins",
+    "HogRider",
+    "IceSpirits",
+    "Rocket",
+    "LogProjectileRolling",
+    "Tornado",
+    "Valkyrie"
+   ],
+   "slug": "executioner,goblins,hog-rider,ice-spirit,rocket,the-log,tornado,valkyrie",
+   "games": 1322,
+   "wins": 621,
+   "vs_hog_26": [
+    30,
+    11
+   ]
+  },
+  {
+   "cards": [
+    "DarkPrince",
+    "ElectroWizard",
+    "GoblinGiant",
+    "Heal",
+    "MiniPekka",
+    "Rage",
+    "ZapMachine",
+    "Zap"
+   ],
+   "slug": "dark-prince,electro-wizard,goblin-giant,heal-spirit,mini-pekka,rage,sparky,zap",
+   "games": 1313,
+   "wins": 653,
+   "vs_hog_26": [
+    25,
+    11
+   ]
+  },
+  {
+   "cards": [
+    "Assassin",
+    "AngryBarbarians",
+    "Elixir Collector",
+    "Heal",
+    "IceGolemite",
+    "Ghost",
+    "ThreeMusketeers",
+    "Zap"
+   ],
+   "slug": "bandit,elite-barbarians,elixir-collector,heal-spirit,ice-golem,royal-ghost,three-musketeers,zap",
+   "games": 1231,
+   "wins": 658,
+   "vs_hog_26": [
+    22,
+    15
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "AngryBarbarians",
+    "Elixir Collector",
+    "Giant",
+    "Heal",
+    "MiniPekka",
+    "Rage",
+    "Witch"
+   ],
+   "slug": "arrows,elite-barbarians,elixir-collector,giant,heal-spirit,mini-pekka,rage,witch",
+   "games": 1181,
+   "wins": 623,
+   "vs_hog_26": [
+    23,
+    5
+   ]
+  },
+  {
+   "cards": [
+    "ArcherQueen",
+    "Arrows",
+    "Assassin",
+    "GoblinGang",
+    "MegaKnight",
+    "Prince",
+    "Wallbreakers",
+    "Zap"
+   ],
+   "slug": "archer-queen,arrows,bandit,goblin-gang,mega-knight,prince,wall-breakers,zap",
+   "games": 1177,
+   "wins": 594,
+   "vs_hog_26": [
+    21,
+    11
+   ]
+  },
+  {
+   "cards": [
+    "GoblinBarrel",
+    "GoblinGang",
+    "IceSpirits",
+    "InfernoTower",
+    "Knight",
+    "Princess",
+    "Rocket",
+    "LogProjectileRolling"
+   ],
+   "slug": "goblin-barrel,goblin-gang,ice-spirit,inferno-tower,knight,princess,rocket,the-log",
+   "games": 1157,
+   "wins": 572,
+   "vs_hog_26": [
+    25,
+    11
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Bats",
+    "Giant",
+    "MiniPekka",
+    "MinionHorde",
+    "SkeletonArmy",
+    "ZapMachine",
+    "Zap"
+   ],
+   "slug": "arrows,bats,giant,mini-pekka,minion-horde,skeleton-army,sparky,zap",
+   "games": 1129,
+   "wins": 584,
+   "vs_hog_26": [
+    26,
+    11
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "ElixirGolem",
+    "Golem",
+    "InfernoDragon",
+    "MiniPekka",
+    "DarkWitch",
+    "Rage",
+    "Witch"
+   ],
+   "slug": "arrows,elixir-golem,golem,inferno-dragon,mini-pekka,night-witch,rage,witch",
+   "games": 1120,
+   "wins": 528,
+   "vs_hog_26": [
+    21,
+    10
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "BarbLog",
+    "ElectroSpirit",
+    "DartBarrell",
+    "GoblinCage",
+    "RoyalHogs",
+    "RoyalRecruits",
+    "MiniSparkys"
+   ],
+   "slug": "arrows,barbarian-barrel,electro-spirit,flying-machine,goblin-cage,royal-hogs,royal-recruits,zappies",
+   "games": 1117,
+   "wins": 557,
+   "vs_hog_26": [
+    18,
+    4
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "Berserker",
+    "ElectroSpirit",
+    "Fireball",
+    "FirespiritHut",
+    "GoblinHut",
+    "Ghost",
+    "RoyalHogs"
+   ],
+   "slug": "barbarian-barrel,berserker,electro-spirit,fireball,furnace,goblin-hut,royal-ghost,royal-hogs",
+   "games": 1109,
+   "wins": 558,
+   "vs_hog_26": [
+    23,
+    13
+   ]
+  },
+  {
+   "cards": [
+    "GoblinCurse",
+    "Golem",
+    "InfernoDragon",
+    "Miner",
+    "DarkWitch",
+    "SkeletonArmy",
+    "SkeletonKing",
+    "Zap"
+   ],
+   "slug": "goblin-curse,golem,inferno-dragon,miner,night-witch,skeleton-army,skeleton-king,zap",
+   "games": 1099,
+   "wins": 518,
+   "vs_hog_26": [
+    20,
+    9
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "Balloon",
+    "BarbLog",
+    "Bowler",
+    "Freeze",
+    "InfernoDragon",
+    "Knight",
+    "Tornado"
+   ],
+   "slug": "baby-dragon,balloon,barbarian-barrel,bowler,freeze,inferno-dragon,knight,tornado",
+   "games": 1062,
+   "wins": 573,
+   "vs_hog_26": [
+    26,
+    14
+   ]
+  },
+  {
+   "cards": [
+    "Giant",
+    "Heal",
+    "MiniPekka",
+    "Skeletons",
+    "ZapMachine",
+    "Tornado",
+    "Wizard",
+    "Zap"
+   ],
+   "slug": "giant,heal-spirit,mini-pekka,skeletons,sparky,tornado,wizard,zap",
+   "games": 1049,
+   "wins": 508,
+   "vs_hog_26": [
+    25,
+    10
+   ]
+  },
+  {
+   "cards": [
+    "Bomber",
+    "AngryBarbarians",
+    "Fireball",
+    "Golem",
+    "MiniPekka",
+    "DarkWitch",
+    "Phoenix",
+    "Zap"
+   ],
+   "slug": "bomber,elite-barbarians,fireball,golem,mini-pekka,night-witch,phoenix,zap",
+   "games": 981,
+   "wins": 479,
+   "vs_hog_26": [
+    21,
+    12
+   ]
+  },
+  {
+   "cards": [
+    "DarkPrince",
+    "FireSpirits",
+    "FirespiritHut",
+    "Snowball",
+    "GoblinDrill",
+    "GoblinHut",
+    "Poison",
+    "Skeletons"
+   ],
+   "slug": "dark-prince,fire-spirit,furnace,giant-snowball,goblin-drill,goblin-hut,poison,skeletons",
+   "games": 960,
+   "wins": 463,
+   "vs_hog_26": [
+    18,
+    13
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "BarbLog",
+    "Bowler",
+    "ElectroGiant",
+    "GoblinHut",
+    "Hunter",
+    "Lightning",
+    "Tornado"
+   ],
+   "slug": "baby-dragon,barbarian-barrel,bowler,electro-giant,goblin-hut,hunter,lightning,tornado",
+   "games": 951,
+   "wins": 465,
+   "vs_hog_26": [
+    18,
+    13
+   ]
+  },
+  {
+   "cards": [
+    "IceWizard",
+    "Knight",
+    "Rocket",
+    "Skeletons",
+    "Tesla",
+    "LogProjectileRolling",
+    "Tornado",
+    "Xbow"
+   ],
+   "slug": "ice-wizard,knight,rocket,skeletons,tesla,the-log,tornado,x-bow",
+   "games": 903,
+   "wins": 454,
+   "vs_hog_26": [
+    14,
+    12
+   ]
+  },
+  {
+   "cards": [
+    "Archer",
+    "AngryBarbarians",
+    "Elixir Collector",
+    "Heal",
+    "Knight",
+    "Monk",
+    "Rage",
+    "ThreeMusketeers"
+   ],
+   "slug": "archers,elite-barbarians,elixir-collector,heal-spirit,knight,monk,rage,three-musketeers",
+   "games": 899,
+   "wins": 435,
+   "vs_hog_26": [
+    19,
+    8
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "BarbLog",
+    "Fireball",
+    "DartBarrell",
+    "GoblinCage",
+    "RoyalHogs",
+    "RoyalRecruits",
+    "MiniSparkys"
+   ],
+   "slug": "arrows,barbarian-barrel,fireball,flying-machine,goblin-cage,royal-hogs,royal-recruits,zappies",
+   "games": 868,
+   "wins": 422,
+   "vs_hog_26": [
+    22,
+    11
+   ]
+  },
+  {
+   "cards": [
+    "Assassin",
+    "IceWizard",
+    "MegaKnight",
+    "Poison",
+    "RamRider",
+    "Ghost",
+    "MergeMaiden",
+    "Zap"
+   ],
+   "slug": "bandit,ice-wizard,mega-knight,poison,ram-rider,royal-ghost,spirit-empress,zap",
+   "games": 846,
+   "wins": 417,
+   "vs_hog_26": [
+    14,
+    12
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "MovingCannon",
+    "Fireball",
+    "IceWizard",
+    "Minions",
+    "Mortar",
+    "Rascals",
+    "SkeletonBalloon"
+   ],
+   "slug": "barbarian-barrel,cannon-cart,fireball,ice-wizard,minions,mortar,rascals,skeleton-barrel",
+   "games": 841,
+   "wins": 425,
+   "vs_hog_26": [
+    12,
+    3
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Snowball",
+    "Graveyard",
+    "SkeletonWarriors",
+    "Musketeer",
+    "DarkWitch"
+   ],
+   "slug": "arrows,bowler,giant,giant-snowball,graveyard,guards,musketeer,night-witch",
+   "games": 814,
+   "wins": 389,
+   "vs_hog_26": [
+    11,
+    5
+   ]
+  },
+  {
+   "cards": [
+    "Barbarians",
+    "DartBarrell",
+    "GoblinCurse",
+    "LavaHound",
+    "Miner",
+    "Phoenix",
+    "Tombstone",
+    "Zap"
+   ],
+   "slug": "barbarians,flying-machine,goblin-curse,lava-hound,miner,phoenix,tombstone,zap",
+   "games": 813,
+   "wins": 419,
+   "vs_hog_26": [
+    13,
+    8
+   ]
+  },
+  {
+   "cards": [
+    "Balloon",
+    "Barbarians",
+    "Fireball",
+    "LavaHound",
+    "MegaMinion",
+    "SkeletonDragons",
+    "Tombstone",
+    "Zap"
+   ],
+   "slug": "balloon,barbarians,fireball,lava-hound,mega-minion,skeleton-dragons,tombstone,zap",
+   "games": 783,
+   "wins": 357,
+   "vs_hog_26": [
+    12,
+    9
+   ]
+  },
+  {
+   "cards": [
+    "Assassin",
+    "MovingCannon",
+    "DarkPrince",
+    "Snowball",
+    "GoblinBarrel",
+    "Princess",
+    "Rascals",
+    "Rocket"
+   ],
+   "slug": "bandit,cannon-cart,dark-prince,giant-snowball,goblin-barrel,princess,rascals,rocket",
+   "games": 781,
+   "wins": 427,
+   "vs_hog_26": [
+    15,
+    8
+   ]
+  },
+  {
+   "cards": [
+    "DarkPrince",
+    "Giant",
+    "MiniPekka",
+    "MinionHorde",
+    "WitchMother",
+    "Rage",
+    "ZapMachine",
+    "Zap"
+   ],
+   "slug": "dark-prince,giant,mini-pekka,minion-horde,mother-witch,rage,sparky,zap",
+   "games": 768,
+   "wins": 379,
+   "vs_hog_26": [
+    13,
+    6
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "DarkPrince",
+    "Fireball",
+    "GoblinCage",
+    "LavaHound",
+    "SkeletonDragons",
+    "MergeMaiden",
+    "Zap"
+   ],
+   "slug": "barbarian-barrel,dark-prince,fireball,goblin-cage,lava-hound,skeleton-dragons,spirit-empress,zap",
+   "games": 749,
+   "wins": 364,
+   "vs_hog_26": [
+    12,
+    6
+   ]
+  },
+  {
+   "cards": [
+    "DarkPrince",
+    "ElectroWizard",
+    "AngryBarbarians",
+    "Giant",
+    "Heal",
+    "Rage",
+    "ZapMachine",
+    "Zap"
+   ],
+   "slug": "dark-prince,electro-wizard,elite-barbarians,giant,heal-spirit,rage,sparky,zap",
+   "games": 729,
+   "wins": 369,
+   "vs_hog_26": [
+    17,
+    8
+   ]
+  },
+  {
+   "cards": [
+    "BombTower",
+    "GoblinDemolisher",
+    "GoblinDrill",
+    "Knight",
+    "EliteArcher",
+    "Skeletons",
+    "LogProjectileRolling",
+    "Tornado"
+   ],
+   "slug": "bomb-tower,goblin-demolisher,goblin-drill,knight,magic-archer,skeletons,the-log,tornado",
+   "games": 709,
+   "wins": 382,
+   "vs_hog_26": [
+    12,
+    9
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "ElixirGolem",
+    "GoblinCurse",
+    "Lightning",
+    "DarkWitch",
+    "SkeletonArmy",
+    "SkeletonKing",
+    "Witch"
+   ],
+   "slug": "arrows,elixir-golem,goblin-curse,lightning,night-witch,skeleton-army,skeleton-king,witch",
+   "games": 703,
+   "wins": 370,
+   "vs_hog_26": [
+    12,
+    6
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "ElixirGolem",
+    "GoblinCurse",
+    "Golem",
+    "InfernoDragon",
+    "MiniPekka",
+    "Witch",
+    "Zap"
+   ],
+   "slug": "arrows,elixir-golem,goblin-curse,golem,inferno-dragon,mini-pekka,witch,zap",
+   "games": 695,
+   "wins": 349,
+   "vs_hog_26": [
+    11,
+    6
+   ]
+  },
+  {
+   "cards": [
+    "ArcherQueen",
+    "Arrows",
+    "Assassin",
+    "Barbarians",
+    "BattleRam",
+    "Elixir Collector",
+    "Heal",
+    "Ghost"
+   ],
+   "slug": "archer-queen,arrows,bandit,barbarians,battle-ram,elixir-collector,heal-spirit,royal-ghost",
+   "games": 665,
+   "wins": 325,
+   "vs_hog_26": [
+    20,
+    11
+   ]
+  },
+  {
+   "cards": [
+    "Bomber",
+    "Cannon",
+    "FireSpirits",
+    "Snowball",
+    "GoblinDrill",
+    "Knight",
+    "Poison",
+    "Skeletons"
+   ],
+   "slug": "bomber,cannon,fire-spirit,giant-snowball,goblin-drill,knight,poison,skeletons",
+   "games": 651,
+   "wins": 312,
+   "vs_hog_26": [
+    10,
+    5
+   ]
+  },
+  {
+   "cards": [
+    "GoblinBarrel",
+    "GoblinGang",
+    "IceWizard",
+    "Prince",
+    "Princess",
+    "Rascals",
+    "Ghost",
+    "LogProjectileRolling"
+   ],
+   "slug": "goblin-barrel,goblin-gang,ice-wizard,prince,princess,rascals,royal-ghost,the-log",
+   "games": 649,
+   "wins": 347,
+   "vs_hog_26": [
+    14,
+    5
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Snowball",
+    "Graveyard",
+    "MiniPekka",
+    "Witch",
+    "MiniSparkys"
+   ],
+   "slug": "arrows,bowler,giant,giant-snowball,graveyard,mini-pekka,witch,zappies",
+   "games": 633,
+   "wins": 353,
+   "vs_hog_26": [
+    11,
+    6
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Assassin",
+    "BattleRam",
+    "ElectroWizard",
+    "GiantSkeleton",
+    "Heal",
+    "RageBarbarian",
+    "WitchMother"
+   ],
+   "slug": "arrows,bandit,battle-ram,electro-wizard,giant-skeleton,heal-spirit,lumberjack,mother-witch",
+   "games": 630,
+   "wins": 343,
+   "vs_hog_26": [
+    17,
+    4
+   ]
+  },
+  {
+   "cards": [
+    "Earthquake",
+    "ElectroSpirit",
+    "Firecracker",
+    "HogRider",
+    "MightyMiner",
+    "Skeletons",
+    "Tesla",
+    "LogProjectileRolling"
+   ],
+   "slug": "earthquake,electro-spirit,firecracker,hog-rider,mighty-miner,skeletons,tesla,the-log",
+   "games": 613,
+   "wins": 289,
+   "vs_hog_26": [
+    9,
+    4
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "MovingCannon",
+    "Fireball",
+    "Goblinstein",
+    "MinionHorde",
+    "Mortar",
+    "WitchMother",
+    "Skeletons"
+   ],
+   "slug": "barbarian-barrel,cannon-cart,fireball,goblinstein,minion-horde,mortar,mother-witch,skeletons",
+   "games": 603,
+   "wins": 314,
+   "vs_hog_26": [
+    8,
+    4
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "BarbLog",
+    "Bowler",
+    "ElectroGiant",
+    "GoblinCage",
+    "Knight",
+    "Lightning",
+    "Tornado"
+   ],
+   "slug": "baby-dragon,barbarian-barrel,bowler,electro-giant,goblin-cage,knight,lightning,tornado",
+   "games": 600,
+   "wins": 330,
+   "vs_hog_26": [
+    12,
+    7
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Assassin",
+    "BattleRam",
+    "ElectroWizard",
+    "FirespiritHut",
+    "GiantSkeleton",
+    "RageBarbarian",
+    "WitchMother"
+   ],
+   "slug": "arrows,bandit,battle-ram,electro-wizard,furnace,giant-skeleton,lumberjack,mother-witch",
+   "games": 596,
+   "wins": 340,
+   "vs_hog_26": [
+    10,
+    1
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Assassin",
+    "BattleRam",
+    "ElectroWizard",
+    "FirespiritHut",
+    "GiantSkeleton",
+    "Heal",
+    "Ghost"
+   ],
+   "slug": "arrows,bandit,battle-ram,electro-wizard,furnace,giant-skeleton,heal-spirit,royal-ghost",
+   "games": 591,
+   "wins": 317,
+   "vs_hog_26": [
+    7,
+    3
+   ]
+  },
+  {
+   "cards": [
+    "ArcherQueen",
+    "Arrows",
+    "Assassin",
+    "Bats",
+    "MegaKnight",
+    "Prince",
+    "Wallbreakers",
+    "Zap"
+   ],
+   "slug": "archer-queen,arrows,bandit,bats,mega-knight,prince,wall-breakers,zap",
+   "games": 565,
+   "wins": 284,
+   "vs_hog_26": [
+    13,
+    9
+   ]
+  },
+  {
+   "cards": [
+    "Bomber",
+    "FireSpirits",
+    "Snowball",
+    "GoblinDrill",
+    "Knight",
+    "Poison",
+    "Skeletons",
+    "Tesla"
+   ],
+   "slug": "bomber,fire-spirit,giant-snowball,goblin-drill,knight,poison,skeletons,tesla",
+   "games": 564,
+   "wins": 267,
+   "vs_hog_26": [
+    19,
+    16
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "BarbLog",
+    "Bowler",
+    "ElectroGiant",
+    "GoblinHut",
+    "Knight",
+    "Lightning",
+    "Tornado"
+   ],
+   "slug": "baby-dragon,barbarian-barrel,bowler,electro-giant,goblin-hut,knight,lightning,tornado",
+   "games": 543,
+   "wins": 278,
+   "vs_hog_26": [
+    5,
+    3
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Snowball",
+    "Graveyard",
+    "Minions",
+    "Witch",
+    "MiniSparkys"
+   ],
+   "slug": "arrows,bowler,giant,giant-snowball,graveyard,minions,witch,zappies",
+   "games": 542,
+   "wins": 290,
+   "vs_hog_26": [
+    13,
+    8
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "BarbLog",
+    "Bowler",
+    "ElectroGiant",
+    "GoblinHut",
+    "Lightning",
+    "WitchMother",
+    "Tornado"
+   ],
+   "slug": "baby-dragon,barbarian-barrel,bowler,electro-giant,goblin-hut,lightning,mother-witch,tornado",
+   "games": 528,
+   "wins": 290,
+   "vs_hog_26": [
+    8,
+    6
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "ElectroWizard",
+    "Fireball",
+    "GoblinCage",
+    "Heal",
+    "RageBarbarian",
+    "Phoenix",
+    "RoyalGiant"
+   ],
+   "slug": "barbarian-barrel,electro-wizard,fireball,goblin-cage,heal-spirit,lumberjack,phoenix,royal-giant",
+   "games": 524,
+   "wins": 239,
+   "vs_hog_26": [
+    7,
+    5
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "Balloon",
+    "BarbLog",
+    "Bowler",
+    "Freeze",
+    "InfernoDragon",
+    "RageBarbarian",
+    "Tornado"
+   ],
+   "slug": "baby-dragon,balloon,barbarian-barrel,bowler,freeze,inferno-dragon,lumberjack,tornado",
+   "games": 523,
+   "wins": 280,
+   "vs_hog_26": [
+    7,
+    4
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "Berserker",
+    "MovingCannon",
+    "ElectroWizard",
+    "AngryBarbarians",
+    "FirespiritHut",
+    "Golem",
+    "Zap"
+   ],
+   "slug": "barbarian-barrel,berserker,cannon-cart,electro-wizard,elite-barbarians,furnace,golem,zap",
+   "games": 513,
+   "wins": 231,
+   "vs_hog_26": [
+    6,
+    2
+   ]
+  },
+  {
+   "cards": [
+    "GoblinCage",
+    "GoblinDemolisher",
+    "InfernoDragon",
+    "LittlePrince",
+    "Miner",
+    "Poison",
+    "GiantBuffer",
+    "Zap"
+   ],
+   "slug": "goblin-cage,goblin-demolisher,inferno-dragon,little-prince,miner,poison,rune-giant,zap",
+   "games": 510,
+   "wins": 242,
+   "vs_hog_26": [
+    12,
+    3
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "Assassin",
+    "BarbLog",
+    "ElectroWizard",
+    "Snowball",
+    "Lightning",
+    "Pekka",
+    "RamRider"
+   ],
+   "slug": "baby-dragon,bandit,barbarian-barrel,electro-wizard,giant-snowball,lightning,pekka,ram-rider",
+   "games": 506,
+   "wins": 260,
+   "vs_hog_26": [
+    14,
+    6
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "BarbLog",
+    "FirespiritHut",
+    "GoblinHut",
+    "Golem",
+    "Lightning",
+    "Tornado",
+    "Valkyrie"
+   ],
+   "slug": "baby-dragon,barbarian-barrel,furnace,goblin-hut,golem,lightning,tornado,valkyrie",
+   "games": 495,
+   "wins": 242,
+   "vs_hog_26": [
+    11,
+    8
+   ]
+  },
+  {
+   "cards": [
+    "DarkPrince",
+    "ElectroWizard",
+    "AngryBarbarians",
+    "Fireball",
+    "Giant",
+    "MegaMinion",
+    "Rage",
+    "Zap"
+   ],
+   "slug": "dark-prince,electro-wizard,elite-barbarians,fireball,giant,mega-minion,rage,zap",
+   "games": 456,
+   "wins": 235,
+   "vs_hog_26": [
+    6,
+    3
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "DarkPrince",
+    "ElectroDragon",
+    "Elixir Collector",
+    "Golem",
+    "RageBarbarian",
+    "SkeletonDragons",
+    "Tornado"
+   ],
+   "slug": "barbarian-barrel,dark-prince,electro-dragon,elixir-collector,golem,lumberjack,skeleton-dragons,tornado",
+   "games": 455,
+   "wins": 243,
+   "vs_hog_26": [
+    4,
+    3
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "Barbarians",
+    "Fireball",
+    "DartBarrell",
+    "LavaHound",
+    "MegaMinion",
+    "Tombstone",
+    "Zap"
+   ],
+   "slug": "baby-dragon,barbarians,fireball,flying-machine,lava-hound,mega-minion,tombstone,zap",
+   "games": 452,
+   "wins": 252,
+   "vs_hog_26": [
+    9,
+    6
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "Balloon",
+    "BarbLog",
+    "Freeze",
+    "IceWizard",
+    "RageBarbarian",
+    "Pekka",
+    "Tornado"
+   ],
+   "slug": "baby-dragon,balloon,barbarian-barrel,freeze,ice-wizard,lumberjack,pekka,tornado",
+   "games": 448,
+   "wins": 224,
+   "vs_hog_26": [
+    6,
+    4
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "Fireball",
+    "Heal",
+    "Hunter",
+    "IceGolemite",
+    "Ghost",
+    "RoyalHogs",
+    "ThreeMusketeers"
+   ],
+   "slug": "barbarian-barrel,fireball,heal-spirit,hunter,ice-golem,royal-ghost,royal-hogs,three-musketeers",
+   "games": 444,
+   "wins": 222,
+   "vs_hog_26": [
+    11,
+    3
+   ]
+  },
+  {
+   "cards": [
+    "Barbarians",
+    "Firecracker",
+    "GiantSkeleton",
+    "SkeletonWarriors",
+    "HogRider",
+    "Lightning",
+    "MinionHorde",
+    "LogProjectileRolling"
+   ],
+   "slug": "barbarians,firecracker,giant-skeleton,guards,hog-rider,lightning,minion-horde,the-log",
+   "games": 444,
+   "wins": 214,
+   "vs_hog_26": [
+    11,
+    7
+   ]
+  },
+  {
+   "cards": [
+    "ArcherQueen",
+    "Arrows",
+    "Assassin",
+    "MegaKnight",
+    "Minions",
+    "Prince",
+    "Wallbreakers",
+    "Zap"
+   ],
+   "slug": "archer-queen,arrows,bandit,mega-knight,minions,prince,wall-breakers,zap",
+   "games": 421,
+   "wins": 238,
+   "vs_hog_26": [
+    7,
+    5
+   ]
+  },
+  {
+   "cards": [
+    "BlowdartGoblin",
+    "ElectroGiant",
+    "Fireball",
+    "GoblinGang",
+    "MightyMiner",
+    "Minions",
+    "SkeletonBalloon",
+    "SuspiciousBush"
+   ],
+   "slug": "dart-goblin,electro-giant,fireball,goblin-gang,mighty-miner,minions,skeleton-barrel,suspicious-bush",
+   "games": 418,
+   "wins": 216,
+   "vs_hog_26": [
+    4,
+    1
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Snowball",
+    "Graveyard",
+    "MiniPekka",
+    "Minions",
+    "Witch"
+   ],
+   "slug": "arrows,bowler,giant,giant-snowball,graveyard,mini-pekka,minions,witch",
+   "games": 408,
+   "wins": 213,
+   "vs_hog_26": [
+    9,
+    6
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "BarbLog",
+    "DarkPrince",
+    "ElectroWizard",
+    "AngryBarbarians",
+    "FirespiritHut",
+    "Golem",
+    "Zap"
+   ],
+   "slug": "baby-dragon,barbarian-barrel,dark-prince,electro-wizard,elite-barbarians,furnace,golem,zap",
+   "games": 403,
+   "wins": 200,
+   "vs_hog_26": [
+    7,
+    3
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "ElixirGolem",
+    "GoblinCurse",
+    "DarkWitch",
+    "SkeletonArmy",
+    "SkeletonKing",
+    "DarkMagic",
+    "Witch"
+   ],
+   "slug": "arrows,elixir-golem,goblin-curse,night-witch,skeleton-army,skeleton-king,void,witch",
+   "games": 401,
+   "wins": 200,
+   "vs_hog_26": [
+    6,
+    0
+   ]
+  },
+  {
+   "cards": [
+    "BabyDragon",
+    "BarbLog",
+    "BattleHealer",
+    "ElectroDragon",
+    "Elixir Collector",
+    "Golem",
+    "MiniPekka",
+    "Tornado"
+   ],
+   "slug": "baby-dragon,barbarian-barrel,battle-healer,electro-dragon,elixir-collector,golem,mini-pekka,tornado",
+   "games": 400,
+   "wins": 189,
+   "vs_hog_26": [
+    7,
+    3
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "ElixirGolem",
+    "Lightning",
+    "DarkWitch",
+    "Rage",
+    "SkeletonArmy",
+    "SkeletonKing",
+    "Witch"
+   ],
+   "slug": "arrows,elixir-golem,lightning,night-witch,rage,skeleton-army,skeleton-king,witch",
+   "games": 394,
+   "wins": 214,
+   "vs_hog_26": [
+    7,
+    4
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Assassin",
+    "BattleRam",
+    "ElectroWizard",
+    "FirespiritHut",
+    "RageBarbarian",
+    "Pekka",
+    "Ghost"
+   ],
+   "slug": "arrows,bandit,battle-ram,electro-wizard,furnace,lumberjack,pekka,royal-ghost",
+   "games": 388,
+   "wins": 211,
+   "vs_hog_26": [
+    8,
+    2
+   ]
+  },
+  {
+   "cards": [
+    "Archer",
+    "ElectroSpirit",
+    "Knight",
+    "Rocket",
+    "Skeletons",
+    "Tesla",
+    "LogProjectileRolling",
+    "Xbow"
+   ],
+   "slug": "archers,electro-spirit,knight,rocket,skeletons,tesla,the-log,x-bow",
+   "games": 385,
+   "wins": 212,
+   "vs_hog_26": [
+    8,
+    4
+   ]
+  },
+  {
+   "cards": [
+    "Cannon",
+    "GoblinBarrel",
+    "Goblins",
+    "IceSpirits",
+    "MightyMiner",
+    "Princess",
+    "Rocket",
+    "LogProjectileRolling"
+   ],
+   "slug": "cannon,goblin-barrel,goblins,ice-spirit,mighty-miner,princess,rocket,the-log",
+   "games": 385,
+   "wins": 207,
+   "vs_hog_26": [
+    5,
+    4
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Bowler",
+    "GoblinGang",
+    "Miner",
+    "MinionHorde",
+    "Mortar",
+    "WitchMother",
+    "Rascals"
+   ],
+   "slug": "arrows,bowler,goblin-gang,miner,minion-horde,mortar,mother-witch,rascals",
+   "games": 384,
+   "wins": 200,
+   "vs_hog_26": [
+    5,
+    2
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "MovingCannon",
+    "Fireball",
+    "Goblinstein",
+    "SkeletonWarriors",
+    "MinionHorde",
+    "Mortar",
+    "WitchMother"
+   ],
+   "slug": "barbarian-barrel,cannon-cart,fireball,goblinstein,guards,minion-horde,mortar,mother-witch",
+   "games": 381,
+   "wins": 216,
+   "vs_hog_26": [
+    11,
+    5
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Assassin",
+    "BattleRam",
+    "ElectroWizard",
+    "FirespiritHut",
+    "GoldenKnight",
+    "Pekka",
+    "Ghost"
+   ],
+   "slug": "arrows,bandit,battle-ram,electro-wizard,furnace,golden-knight,pekka,royal-ghost",
+   "games": 365,
+   "wins": 200,
+   "vs_hog_26": [
+    9,
+    3
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "ElectroSpirit",
+    "Fireball",
+    "DartBarrell",
+    "GoblinCage",
+    "RoyalHogs",
+    "RoyalRecruits",
+    "MiniSparkys"
+   ],
+   "slug": "barbarian-barrel,electro-spirit,fireball,flying-machine,goblin-cage,royal-hogs,royal-recruits,zappies",
+   "games": 364,
+   "wins": 168,
+   "vs_hog_26": [
+    5,
+    2
+   ]
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Balloon",
+    "Barbarians",
+    "InfernoDragon",
+    "LavaHound",
+    "Miner",
+    "SkeletonDragons",
+    "Zap"
+   ],
+   "slug": "arrows,balloon,barbarians,inferno-dragon,lava-hound,miner,skeleton-dragons,zap",
+   "games": 362,
+   "wins": 170,
+   "vs_hog_26": [
+    12,
+    5
+   ]
+  },
+  {
+   "cards": [
+    "BarbLog",
+    "Bats",
+    "Graveyard",
+    "IceWizard",
+    "Knight",
+    "Poison",
+    "Skeletons",
+    "Tesla"
+   ],
+   "slug": "barbarian-barrel,bats,graveyard,ice-wizard,knight,poison,skeletons,tesla",
+   "games": 358,
+   "wins": 139,
+   "vs_hog_26": [
+    5,
+    2
+   ]
+  },
+  {
+   "cards": [
+    "ArcherQueen",
+    "Cannon",
+    "Earthquake",
+    "ElectroSpirit",
+    "RoyalDelivery",
+    "RoyalHogs",
+    "Skeletons",
+    "LogProjectileRolling"
+   ],
+   "slug": "archer-queen,cannon,earthquake,electro-spirit,royal-delivery,royal-hogs,skeletons,the-log",
+   "games": 349,
+   "wins": 169,
+   "vs_hog_26": [
+    9,
+    6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "type": "battle",
+ "seed": 95,
+ "engine_seed": 1927747185,
+ "decks": [
+  [
+   "Mortar",
+   "Valkyrie",
+   "LittlePrince",
+   "SuperArcher",
+   "GoblinDemolisher",
+   "MinionHorde",
+   "GlobalLightning",
+   "ThreeMusketeers"
+  ],
+  [
+   "Xbow",
+   "BlowdartGoblin",
+   "Archer",
+   "Goblinstein",
+   "Assassin",
+   "GoblinPartyRocket",
+   "Fisherman",
+   "GoblinGiant"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 313,
+ "play_every": 3,
+ "illegal_share": 0.0,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "LittlePrince",
+   15595,
+   8479
+  ],
+  [
+   3,
+   "play",
+   0,
+   "GlobalLightning",
+   499,
+   14499
+  ],
+  [
+   57,
+   "play",
+   0,
+   "SuperArcher",
+   15000,
+   14500
+  ],
+  [
+   261,
+   "ability",
+   0,
+   7
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "ground_unit_clips_water|spawned_in_water",
+  "tick": 311,
+  "detail": "unit 31 ChampionGuard at 16284,16775 (cell 32,33) state 4 for 2 ticks",
+  "trace": null
+ }
+}

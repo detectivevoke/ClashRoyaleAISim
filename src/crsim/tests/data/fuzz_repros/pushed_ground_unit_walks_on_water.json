@@ -1,0 +1,65 @@
+{
+ "type": "battle",
+ "seed": 725,
+ "engine_seed": 579585994,
+ "decks": [
+  [
+   "SkeletonArmy",
+   "Rocket",
+   "GiantBuffer",
+   "Archer",
+   "MegaMinion",
+   "Clone",
+   "LittlePrince",
+   "BossBandit"
+  ],
+  [
+   "Skeletons",
+   "GiantSkeleton",
+   "Tornado",
+   "ElectroWizard",
+   "PrinceBuff",
+   "Ghost",
+   "InfernoDragon",
+   "BombTower"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 29,
+ "play_every": 16,
+ "illegal_share": 0.25,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "SkeletonArmy",
+   9000,
+   14500
+  ],
+  [
+   16,
+   "play",
+   0,
+   "Archer",
+   7150,
+   13926
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "ground_unit_in_water|entered_in_state_1",
+  "tick": 27,
+  "detail": "unit 15 Skeleton at 7678,15266 (cell 15,30) state 1 for 5 ticks",
+  "trace": null
+ }
+}

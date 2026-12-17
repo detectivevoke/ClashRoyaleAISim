@@ -1,0 +1,57 @@
+{
+ "type": "battle",
+ "seed": 32,
+ "engine_seed": 798782432,
+ "decks": [
+  [
+   "Zap",
+   "Earthquake",
+   "ZapMachine",
+   "SkeletonKing",
+   "SuperArcher",
+   "Xbow",
+   "RageBarbarian",
+   "GoblinGang"
+  ],
+  [
+   "MegaKnight",
+   "GiantSkeleton",
+   "ArcherQueen",
+   "GoblinBarrel",
+   "ElectroSpirit",
+   "SkeletonBalloon",
+   "ZapMachine",
+   "Wallbreakers"
+  ]
+ ],
+ "levels": [
+  11,
+  11
+ ],
+ "king_levels": [
+  11,
+  11
+ ],
+ "heroes": [],
+ "ticks": 2,
+ "play_every": 3,
+ "illegal_share": 0.25,
+ "actions": [
+  [
+   0,
+   "play",
+   0,
+   "Earthquake",
+   18000,
+   31015
+  ]
+ ],
+ "fork": null,
+ "determinism": false,
+ "expect": {
+  "signature": "illegal_play_accepted|spell_outside_arena",
+  "tick": 0,
+  "detail": "side 0 Earthquake at 18000,31015 accepted (spell_outside_arena)",
+  "trace": null
+ }
+}
