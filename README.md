@@ -1,6 +1,6 @@
 <div align="center">
 
-# crsim
+# ClashRoyaleAISim
 
 **A fast, deterministic Clash Royale battle simulator — and a Hog Cycle AI that plays like a chess engine.**
 
@@ -11,7 +11,7 @@ forward, and picks the best — about 50 ms after you play.
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Tests](https://img.shields.io/badge/tests-238%20modules-brightgreen.svg)
 ![Cards](https://img.shields.io/badge/cards-145%20%2B%2034%20evos%20%2B%2018%20heroes-orange.svg)
-[![GitHub stars](https://img.shields.io/github/stars/detectivevoke/crsim?style=social)](https://github.com/detectivevoke/crsim/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/detectivevoke/ClashRoyaleAISim?style=social)](https://github.com/detectivevoke/ClashRoyaleAISim/stargazers)
 
 <img src="docs/assets/play.jpg" alt="Playing against the Hog AI in the browser: the arena, both hands, and the options the AI is weighing drawn on the board" width="800">
 
@@ -39,8 +39,8 @@ forward, and picks the best — about 50 ms after you play.
 ## Quick start
 
 ```bash
-git clone https://github.com/detectivevoke/crsim.git
-cd crsim
+git clone https://github.com/detectivevoke/ClashRoyaleAISim.git
+cd ClashRoyaleAISim
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e .
 python tools/build_cext.py        # optional: C speedups, up to 10x faster (needs a C compiler)
