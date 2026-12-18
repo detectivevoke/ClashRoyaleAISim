@@ -2,17 +2,22 @@
 
 # crsim
 
-**A fast, deterministic Clash Royale battle simulator, and a Hog Cycle AI that plays like a chess engine.**
+**A fast, deterministic Clash Royale battle simulator — and a Hog Cycle AI that plays like a chess engine.**
 
-No neural network. No training run. It copies the battle, plays every sensible move forward,
-and picks the best, about 50 ms after you play.
+No neural network. No training run. No GPU. It copies the battle, plays every sensible move
+forward, and picks the best — about 50 ms after you play.
 
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Tests](https://img.shields.io/badge/tests-238%20modules-brightgreen.svg)
 ![Cards](https://img.shields.io/badge/cards-145%20%2B%2034%20evos%20%2B%2018%20heroes-orange.svg)
+[![GitHub stars](https://img.shields.io/github/stars/detectivevoke/crsim?style=social)](https://github.com/detectivevoke/crsim/stargazers)
 
 <img src="docs/assets/play.jpg" alt="Playing against the Hog AI in the browser: the arena, both hands, and the options the AI is weighing drawn on the board" width="800">
+
+<sub>Play against the Hog AI in your browser — it draws the options it is weighing on the arena.</sub>
+
+[Quick start](#quick-start) · [The Hog AI](#the-hog-ai) · [The simulator](#the-simulator) · [Docs](#documentation) · [Contributing](#contributing)
 
 </div>
 
@@ -27,15 +32,21 @@ and picks the best, about 50 ms after you play.
 | **A play page** (`tools/live_viewer.py`) | Play against the AI in your browser, with its thinking drawn on the arena. Or watch any two bots play. |
 | **A research toolkit** | Exact battle forks for what-if questions, a replay bridge, a Gymnasium environment, PPO and AlphaZero-style training loops, a fuzzer, benchmarks and a 238-module test suite. |
 
+| 145 cards | 34 evolutions | 18 hero forms | 238 test modules | ~400× real time |
+|:---:|:---:|:---:|:---:|:---:|
+| incl. champions & tower troops | each tested in a real battle | each tested in a real battle | all in the suite | with the optional C speedups |
+
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/crsim.git
+git clone https://github.com/detectivevoke/crsim.git
 cd crsim
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e .
 python tools/build_cext.py        # optional: C speedups, up to 10x faster (needs a C compiler)
 ```
+
+> Python 3.10+ and NumPy are all you need. No GPU, no model download.
 
 **Play against the AI:**
 
@@ -206,6 +217,8 @@ The runner exits non-zero only for a failure not listed in `tools/known_red.txt`
 
 Issues and pull requests are welcome; start with [CONTRIBUTING.md](CONTRIBUTING.md). The most
 useful thing you can send is a battle where crsim and the real game disagree, with a seed and the plays.
+
+If you find this useful or fun, a star helps other Clash Royale and game-AI people find it.
 
 ## License
 
